@@ -152,7 +152,7 @@ LINES = [
     {
         "id": "arl", "name": "Airport Rail Link", "short": "ARL", "system": "arl",
         "color": "C4122F", "textColor": "FFFFFF", "pay": "Kreditkarte kontaktlos oder Token",
-        "speed": 62, "dwell": 0.8, "hours": ["05:30", "24:00"],
+        "speed": 80, "dwell": 0.7, "hours": ["05:30", "24:00"],
         "headway": {"peak": 10, "day": 13, "evening": 13, "night": 15},
         "fare": {"model": "linear", "base": 15, "step": 5, "max": 45},
         "stations": [
@@ -165,7 +165,7 @@ LINES = [
     {
         "id": "srt_dark_red", "name": "SRT Dark Red Line", "short": "Red", "system": "srt_red",
         "color": "8A1C22", "textColor": "FFFFFF", "pay": "Kreditkarte kontaktlos oder Ticket",
-        "speed": 60, "dwell": 1.0, "hours": ["05:30", "24:00"],
+        "speed": 75, "dwell": 0.7, "hours": ["05:30", "24:00"],
         "headway": {"peak": 12, "day": 15, "evening": 15, "night": 20},
         "fare": {"model": "perkm", "base": 12, "perKm": 1.5, "max": 42},
         "stations": [
@@ -282,6 +282,9 @@ def candidates(elements):
             continue
         names = [t.get(k) for k in ("name:en", "name", "official_name:en", "alt_name:en", "old_name:en", "int_name") if t.get(k)]
         th = t.get("name:th") or (t.get("name") if re.search(r"[\u0E00-\u0E7F]", t.get("name", "")) else None)
+        if th:
+            th = re.sub(r"\s*\(.*?\)\s*", "", th)
+            th = re.sub(r"^สถานี\s*", "", th).strip() or None
         refs = set()
         for k in ("ref", "ref:bts", "ref:mrt", "ref:srt", "railway:ref", "local_ref"):
             for r in (t.get(k) or "").replace(",", ";").split(";"):

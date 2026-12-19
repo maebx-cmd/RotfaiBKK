@@ -42,7 +42,10 @@ final class AppSettings: ObservableObject {
     @Published var maxWalkMeters: Double { didSet { d.set(maxWalkMeters, forKey: "maxWalkMeters") } }
 
     private init() {
-        func v(_ k: String, _ def: Double) -> Double { d.object(forKey: k) == nil ? def : d.double(forKey: k) }
+        func v(_ k: String, _ def: Double) -> Double {
+            let ud = UserDefaults.standard
+            return ud.object(forKey: k) == nil ? def : ud.double(forKey: k)
+        }
         carBase = v("carBase", 45)
         carPerKm = v("carPerKm", 9)
         bikeBase = v("bikeBase", 25)
