@@ -48,6 +48,17 @@ struct Journey: Identifiable {
     var transferCount: Int { max(0, rides.count - 1) }
     var walkMinutes: Double { legs.filter { $0.kind != .ride }.map(\.minutes).reduce(0, +) }
     var isWalkOnly: Bool { rides.isEmpty }
+    /// Linienfolge inkl. Umstiegsstationen, ohne Ein-/Ausstiegsstation – fasst Varianten mit anderem Fußweg zusammen.
+    var lineSignature: String {
+        let rs = rides
+        var parts: [String] = []
+        for (i, r) in rs.enumerated() {
+            var p = r.line?.id ?? ""
+            if i > 0, let s = r.stations.first { p += "@\(s.code)" }
+            parts.append(p)
+        }
+        return parts.joined(separator: ">")
+    }
     var signature: String { rides.map { "\($0.line?.id ?? "")>\($0.stations.first?.id ?? "")>\($0.stations.last?.id ?? "")" }.joined(separator: "|") }
 
     var closedLines: [Line] {
@@ -70,6 +81,8 @@ struct Journey: Identifiable {
 struct Router {
     let store: NetworkStore
     let settings: AppSettings
+
+    static func key(_ a: String, _ b: String) -> String { a < b ? "\(a)|\(b)" : "\(b)|\(a)" }
 
     private enum Step { case start(walkM: Double), ride(from: String, line: String, minutes: Double, km: Double), transfer(Transfer) }
 
@@ -105,20 +118,65 @@ struct Router {
             if seenLines.count >= 3 { break }
         }
 
-        for run in runs {
-            let res = dijkstra(origins: run.origins, depart: depart, penalty: run.penalty)
+        func collect(_ res: (dist: [String: Double], prev: [String: (String?, Step)])) -> [Journey] {
+            var found: [Journey] = []
             for (d, dm) in dests {
                 guard res.dist[d.id] != nil else { continue }
                 if let j = buildJourney(dest: d, destMeters: dm, from: from, to: to, prev: res.prev, depart: depart) {
-                    results.append(j)
+                    found.append(j)
                 }
+            }
+            return found
+        }
+
+        var base: [Journey] = []
+        for run in runs {
+            base += collect(dijkstra(origins: run.origins, depart: depart, penalty: run.penalty))
+        }
+        results += base
+
+        // Alternativen: je einen genutzten Umstieg (bzw. Umstiegspaar) sperren und neu suchen
+        var bannedSets: [Set<String>] = []
+        let ranked = base.sorted { $0.totalMinutes < $1.totalMinutes }
+        var seenSig = Set<String>()
+        for j in ranked where !seenSig.contains(j.lineSignature) {
+            seenSig.insert(j.lineSignature)
+            let keys = j.legs.filter { $0.kind == .transfer }.compactMap { leg -> String? in
+                guard let a = leg.stations.first, let b = leg.stations.last else { return nil }
+                return Router.key(a.id, b.id)
+            }
+            for k in keys { bannedSets.append([k]) }
+            if keys.count > 1 { bannedSets.append(Set(keys)) }
+            if seenSig.count >= 3 { break }
+        }
+        var bannedDone = Set<String>()
+        for b in bannedSets.prefix(10) {
+            let id = b.sorted().joined(separator: ",")
+            if bannedDone.contains(id) { continue }
+            bannedDone.insert(id)
+            results += collect(dijkstra(origins: Array(origins), depart: depart, penalty: 0, banned: b))
+        }
+        // zweite Stufe: Umstiege der neu gefundenen Wege ebenfalls sperren (findet Wege mit mehr Umstiegen)
+        let second = results.filter { !$0.isWalkOnly && !seenSig.contains($0.lineSignature) }
+            .sorted { $0.totalMinutes < $1.totalMinutes }.prefix(3)
+        for j in second {
+            let keys = j.legs.filter { $0.kind == .transfer }.compactMap { leg -> String? in
+                guard let a = leg.stations.first, let b = leg.stations.last else { return nil }
+                return Router.key(a.id, b.id)
+            }
+            for k in keys {
+                let set: Set<String> = [k]
+                let id = set.sorted().joined(separator: ",")
+                if bannedDone.contains(id) { continue }
+                bannedDone.insert(id)
+                results += collect(dijkstra(origins: Array(origins), depart: depart, penalty: 0, banned: set))
             }
         }
 
         // Duplikate entfernen, sortieren, ausdünnen
         var best: [String: Journey] = [:]
         for j in results {
-            let key = j.isWalkOnly ? "walk" : j.signature
+            let key = j.isWalkOnly ? "walk" : j.lineSignature
             if let e = best[key], e.totalMinutes <= j.totalMinutes { continue }
             best[key] = j
         }
@@ -128,7 +186,7 @@ struct Router {
         list = list.filter { $0.totalMinutes <= limit || ($0.isWalkOnly && $0.totalMinutes <= 30) }
         var transit = list.filter { !$0.isWalkOnly }
         let walk = list.first { $0.isWalkOnly }
-        transit = Array(transit.prefix(4))
+        transit = Array(transit.prefix(5))
         if let first = transit.first {
             transit[0].tags.append("Schnellste")
             if let cheapIdx = transit.indices.min(by: { transit[$0].fare < transit[$1].fare }),
@@ -145,7 +203,8 @@ struct Router {
         return out
     }
 
-    private func dijkstra(origins: [(Station, Double)], depart: Date, penalty: Double) -> (dist: [String: Double], prev: [String: (String?, Step)]) {
+    private func dijkstra(origins: [(Station, Double)], depart: Date, penalty: Double,
+                          banned: Set<String> = []) -> (dist: [String: Double], prev: [String: (String?, Step)]) {
         var dist: [String: Double] = [:]
         var prev: [String: (String?, Step)] = [:]
         var queue: [(String, Double)] = []
@@ -179,6 +238,7 @@ struct Router {
                 }
             }
             for t in store.transfersFrom[u] ?? [] {
+                if banned.contains(Router.key(t.from, t.to)) { continue }
                 guard let toSt = store.station(t.to), let line = store.line(toSt.line) else { continue }
                 let c = du + t.minutes + Schedule.headway(line, at: depart) / 2 + 1 + penalty
                 if c < dist[t.to] ?? .infinity {
