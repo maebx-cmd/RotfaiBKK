@@ -1,0 +1,74 @@
+name: Build IPA
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Netzdaten aus OpenStreetMap erzeugen
+        run: python3 tools/build_network.py --report network_report.txt
+
+      - name: XcodeGen installieren
+        run: brew install xcodegen
+
+      - name: Xcode-Projekt erzeugen
+        run: xcodegen generate
+
+      - name: App bauen (unsigniert)
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project Rotfai.xcodeproj \
+            -scheme Rotfai \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build > xcodebuild.log 2>&1 || true
+          grep -E "error:|BUILD (SUCCEEDED|FAILED)" xcodebuild.log | head -100 || true
+          test -d build/Build/Products/Release-iphoneos/Rotfai.app
+
+      - name: IPA packen
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/Rotfai.app Payload/
+          zip -qry Rotfai.ipa Payload
+          ls -la Rotfai.ipa
+
+      - name: IPA als Artefakt
+        uses: actions/upload-artifact@v4
+        with:
+          name: Rotfai-ipa
+          path: Rotfai.ipa
+
+      - name: Release (direkter IPA-Download am iPhone)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: Rotfai Build ${{ github.run_number }}
+          files: Rotfai.ipa
+          prerelease: true
+
+      - name: Protokoll in Branch ci-log
+        if: always()
+        run: |
+          mkdir -p /tmp/ci
+          cp network_report.txt /tmp/ci/ 2>/dev/null || true
+          cp Rotfai/Resources/network.json /tmp/ci/ 2>/dev/null || true
+          grep -E "error:|warning: .*(deprecated|never)" xcodebuild.log | sort -u | head -300 > /tmp/ci/build_errors.txt 2>/dev/null || true
+          tail -60 xcodebuild.log > /tmp/ci/build_tail.txt 2>/dev/null || true
+          echo "${{ job.status }} · Lauf ${{ github.run_number }} · $(date -u)" > /tmp/ci/status.txt
+          cd /tmp/ci
+          git init -q && git checkout -q -b ci-log && git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "CI ${{ github.run_number }}"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" ci-log

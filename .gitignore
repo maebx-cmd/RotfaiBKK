@@ -1,0 +1,8 @@
+build/
+*.xcodeproj/
+Payload/
+*.ipa
+xcodebuild.log
+network_report.txt
+tools/osm_cache.json
+.DS_Store
