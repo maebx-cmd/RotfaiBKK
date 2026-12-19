@@ -2,7 +2,7 @@ name: Build IPA
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, reiseplaner ]
   workflow_dispatch:
 
 permissions:

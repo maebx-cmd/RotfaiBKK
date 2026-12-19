@@ -5,6 +5,8 @@ struct PlanRequest: Identifiable, Hashable {
     let id = UUID()
     var from: Place?
     var to: Place?
+    /// Abfahrt zu einer festen Zeit (z. B. aus dem Tagesplan)
+    var departAt: Date? = nil
 }
 
 struct HomeView: View {

@@ -22,12 +22,12 @@ targets:
     info:
       path: Rotfai/Info.plist
       properties:
-        CFBundleDisplayName: Rotfai
+        CFBundleDisplayName: Reiseplaner
         CFBundleShortVersionString: "$(MARKETING_VERSION)"
         CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         UILaunchScreen: {}
         UIUserInterfaceStyle: Light
-        NSLocationWhenInUseUsageDescription: "Rotfai nutzt deinen Standort als Startpunkt und zeigt Stationen in deiner Nähe."
+        NSLocationWhenInUseUsageDescription: "Dein Standort dient als Startpunkt für Routen, zeigt Stationen in der Nähe und plant den Rest des Tages ab hier."
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
         UISupportedInterfaceOrientations~ipad:
@@ -36,6 +36,8 @@ targets:
           - UIInterfaceOrientationLandscapeLeft
           - UIInterfaceOrientationLandscapeRight
         ITSAppUsesNonExemptEncryption: false
+        LSApplicationQueriesSchemes:
+          - comgooglemaps
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.noahluyten.rotfai

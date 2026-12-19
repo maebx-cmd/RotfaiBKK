@@ -67,6 +67,8 @@ struct PlannerView: View {
     @State private var picking: PickTarget?
     @State private var showTime = false
     let request: PlanRequest
+    /// Aus dem Tagesplan geöffnet: gewählte Verbindung dort übernehmen
+    var onAdopt: ((Journey) -> Void)? = nil
 
     enum PickTarget: String, Identifiable { case from, to; var id: String { rawValue } }
 
@@ -91,6 +93,10 @@ struct PlannerView: View {
             guard model.from == nil && model.to == nil else { return }
             model.from = request.from ?? location.location.map { .current($0.coordinate) }
             model.to = request.to
+            if let d = request.departAt, d > Date().addingTimeInterval(-600) {
+                model.departNow = false
+                model.departAt = d
+            }
             if model.from == nil { picking = .from } else if model.to == nil { picking = .to }
             recompute()
         }
@@ -201,6 +207,17 @@ struct PlannerView: View {
                 ForEach(transit) { j in
                     NavigationLink { JourneyDetailView(journey: j, from: model.from!, to: model.to!) } label: {
                         JourneyCard(journey: j, highlighted: j.id == transit.first?.id)
+                    }
+                    if let onAdopt {
+                        Button {
+                            onAdopt(j)
+                            dismiss()
+                        } label: {
+                            Label("In den Tagesplan übernehmen", systemImage: "calendar.badge.plus")
+                                .font(.system(size: 14, weight: .bold)).foregroundStyle(.white)
+                                .frame(maxWidth: .infinity).frame(height: 44)
+                                .background(Theme.ink, in: RoundedRectangle(cornerRadius: 12))
+                        }
                     }
                 }
                 if let w = model.journeys.first(where: { $0.isWalkOnly }) {

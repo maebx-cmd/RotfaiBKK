@@ -1,3 +1,12 @@
+# Reiseplaner + Rotfai
+
+Branch `reiseplaner`: Rotfai ist hier Teil einer Reiseplaner-App. Neuer Tab **Reisen**:
+Reise anlegen (Ziel weltweit, Zeitraum, Tagesfenster, Unterkunft, Hitzegrenze), Wunsch-Sehenswürdigkeiten eintragen
+(Öffnungszeiten aus OpenStreetMap), Tage automatisch planen lassen (Gruppierung nach Nähe, Öffnungszeiten,
+stündliche gefühlte Temperatur von Open-Meteo, Hitzepausen). In Bangkok rechnet der Plan die Wege mit der
+Rotfai-Engine (BTS/MRT/ARL/SRT); jede Etappe öffnet den Rotfai-Planer, eine gewählte Verbindung lässt sich in den
+Tagesplan übernehmen. Anderswo: geschätzte Öffi-Zeiten, Route über Apple oder Google Maps.
+
 # Rotfai – Bahn-Navigator für Bangkok
 
 Native iOS-App (Swift/SwiftUI, iOS 17+) im Citymapper-Stil, nur für Bangkoks Schienennetz:

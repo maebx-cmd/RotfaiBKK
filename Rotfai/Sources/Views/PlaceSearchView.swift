@@ -6,6 +6,7 @@ struct PlaceSearchView: View {
     @EnvironmentObject var store: NetworkStore
     @EnvironmentObject var location: LocationService
     @EnvironmentObject var saved: SavedStore
+    @EnvironmentObject var trips: TripStore
     @Environment(\.dismiss) private var dismiss
     @StateObject private var search = PlaceSearch()
     @State private var direct: [Place] = []
@@ -31,6 +32,9 @@ struct PlaceSearchView: View {
                     }
                     if let h = saved.home {
                         Section("Hotel / Zuhause") { placeRow(h, icon: "house.fill") }
+                    }
+                    if let tp = trips.bangkokTripPlaces, !tp.places.isEmpty {
+                        Section("Reise: \(tp.name)") { ForEach(tp.places) { placeRow($0, icon: "suitcase.fill") } }
                     }
                     if !saved.places.isEmpty {
                         Section("Gemerkt") { ForEach(saved.places) { placeRow($0, icon: "star.fill") } }
