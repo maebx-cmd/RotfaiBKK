@@ -1,0 +1,3671 @@
+{
+ "version": "2026-12-19",
+ "source": "Stationen: © OpenStreetMap-Mitwirkende (ODbL). Tarife, Takte, Betriebszeiten: eigene Zusammenstellung (Stand Dez. 2026), Näherungswerte.",
+ "lines": [
+  {
+   "id": "bts_sukhumvit",
+   "name": "BTS Sukhumvit",
+   "short": "BTS",
+   "system": "bts",
+   "color": "7AB648",
+   "textColor": "15171A",
+   "pay": "Rabbit Card oder Ticket",
+   "hours": [
+    "05:15",
+    "24:00"
+   ],
+   "headway": {
+    "peak": 3.5,
+    "day": 6,
+    "evening": 7,
+    "night": 9
+   },
+   "fare": {
+    "model": "bts"
+   },
+   "termini": [
+    "Khu Khot",
+    "Kheha"
+   ],
+   "stations": [
+    "N24",
+    "N23",
+    "N22",
+    "N21",
+    "N20",
+    "N19",
+    "N18",
+    "N17",
+    "N16",
+    "N15",
+    "N14",
+    "N13",
+    "N12",
+    "N11",
+    "N10",
+    "N9",
+    "N8",
+    "N7",
+    "N5",
+    "N4",
+    "N3",
+    "N2",
+    "N1",
+    "CEN",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E20",
+    "E21",
+    "E22",
+    "E23"
+   ],
+   "branches": []
+  },
+  {
+   "id": "bts_silom",
+   "name": "BTS Silom",
+   "short": "BTS",
+   "system": "bts",
+   "color": "0B7A4B",
+   "textColor": "FFFFFF",
+   "pay": "Rabbit Card oder Ticket",
+   "hours": [
+    "05:15",
+    "24:00"
+   ],
+   "headway": {
+    "peak": 4,
+    "day": 6,
+    "evening": 7,
+    "night": 9
+   },
+   "fare": {
+    "model": "bts"
+   },
+   "termini": [
+    "National Stadium",
+    "Bang Wa"
+   ],
+   "stations": [
+    "W1",
+    "CEN",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12"
+   ],
+   "branches": []
+  },
+  {
+   "id": "bts_gold",
+   "name": "BTS Gold Line",
+   "short": "Gold",
+   "system": "gold",
+   "color": "B8932A",
+   "textColor": "15171A",
+   "pay": "Rabbit Card oder Ticket",
+   "hours": [
+    "06:00",
+    "24:00"
+   ],
+   "headway": {
+    "peak": 6,
+    "day": 8,
+    "evening": 8,
+    "night": 10
+   },
+   "fare": {
+    "model": "flat",
+    "amount": 17
+   },
+   "termini": [
+    "Krung Thon Buri",
+    "Khlong San"
+   ],
+   "stations": [
+    "G1",
+    "G2",
+    "G3"
+   ],
+   "branches": []
+  },
+  {
+   "id": "mrt_blue",
+   "name": "MRT Blue Line",
+   "short": "Blue",
+   "system": "mrt_blue",
+   "color": "1E4FA3",
+   "textColor": "FFFFFF",
+   "pay": "Kreditkarte kontaktlos oder Token",
+   "hours": [
+    "05:30",
+    "24:00"
+   ],
+   "headway": {
+    "peak": 5,
+    "day": 7,
+    "evening": 8,
+    "night": 10
+   },
+   "fare": {
+    "model": "table",
+    "table": [
+     17,
+     20,
+     22,
+     25,
+     27,
+     29,
+     32,
+     34,
+     37,
+     39,
+     42,
+     44
+    ]
+   },
+   "termini": [
+    "Lak Song",
+    "Tha Phra"
+   ],
+   "stations": [
+    "BL38",
+    "BL37",
+    "BL36",
+    "BL35",
+    "BL34",
+    "BL33",
+    "BL01",
+    "BL02",
+    "BL03",
+    "BL04",
+    "BL05",
+    "BL06",
+    "BL07",
+    "BL08",
+    "BL09",
+    "BL10",
+    "BL11",
+    "BL12",
+    "BL13",
+    "BL14",
+    "BL15",
+    "BL16",
+    "BL17",
+    "BL18",
+    "BL19",
+    "BL20",
+    "BL21",
+    "BL22",
+    "BL23",
+    "BL24",
+    "BL25",
+    "BL26",
+    "BL27",
+    "BL28",
+    "BL29",
+    "BL30",
+    "BL31",
+    "BL32"
+   ],
+   "branches": []
+  },
+  {
+   "id": "mrt_purple",
+   "name": "MRT Purple Line",
+   "short": "Purple",
+   "system": "mrt_purple",
+   "color": "6B3FA0",
+   "textColor": "FFFFFF",
+   "pay": "Kreditkarte kontaktlos oder Token",
+   "hours": [
+    "05:30",
+    "24:00"
+   ],
+   "headway": {
+    "peak": 6,
+    "day": 10,
+    "evening": 10,
+    "night": 12
+   },
+   "fare": {
+    "model": "table",
+    "table": [
+     14,
+     17,
+     20,
+     23,
+     25,
+     27,
+     30,
+     33,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   "termini": [
+    "Khlong Bang Phai",
+    "Tao Poon"
+   ],
+   "stations": [
+    "PP01",
+    "PP02",
+    "PP03",
+    "PP04",
+    "PP05",
+    "PP06",
+    "PP07",
+    "PP08",
+    "PP09",
+    "PP10",
+    "PP11",
+    "PP12",
+    "PP13",
+    "PP14",
+    "PP15",
+    "PP16"
+   ],
+   "branches": []
+  },
+  {
+   "id": "mrt_yellow",
+   "name": "MRT Yellow Line",
+   "short": "Yellow",
+   "system": "mrt_yellow",
+   "color": "E5B800",
+   "textColor": "15171A",
+   "pay": "Kreditkarte kontaktlos oder Rabbit Card",
+   "hours": [
+    "06:00",
+    "24:00"
+   ],
+   "headway": {
+    "peak": 5,
+    "day": 8,
+    "evening": 10,
+    "night": 10
+   },
+   "fare": {
+    "model": "linear",
+    "base": 15,
+    "step": 3,
+    "max": 45,
+    "estimate": true
+   },
+   "termini": [
+    "Lat Phrao",
+    "Samrong"
+   ],
+   "stations": [
+    "YL01",
+    "YL02",
+    "YL03",
+    "YL04",
+    "YL05",
+    "YL06",
+    "YL07",
+    "YL08",
+    "YL09",
+    "YL10",
+    "YL11",
+    "YL12",
+    "YL13",
+    "YL14",
+    "YL15",
+    "YL16",
+    "YL17",
+    "YL18",
+    "YL19",
+    "YL20",
+    "YL21",
+    "YL22",
+    "YL23"
+   ],
+   "branches": []
+  },
+  {
+   "id": "mrt_pink",
+   "name": "MRT Pink Line",
+   "short": "Pink",
+   "system": "mrt_pink",
+   "color": "E0569B",
+   "textColor": "15171A",
+   "pay": "Kreditkarte kontaktlos oder Rabbit Card",
+   "hours": [
+    "06:00",
+    "24:00"
+   ],
+   "headway": {
+    "peak": 5,
+    "day": 8,
+    "evening": 10,
+    "night": 10
+   },
+   "fare": {
+    "model": "linear",
+    "base": 15,
+    "step": 3,
+    "max": 45,
+    "estimate": true
+   },
+   "termini": [
+    "Nonthaburi Civic Center",
+    "Min Buri"
+   ],
+   "stations": [
+    "PK01",
+    "PK02",
+    "PK03",
+    "PK04",
+    "PK05",
+    "PK06",
+    "PK07",
+    "PK08",
+    "PK09",
+    "PK10",
+    "PK11",
+    "PK12",
+    "PK13",
+    "PK14",
+    "PK15",
+    "PK16",
+    "PK17",
+    "PK18",
+    "PK19",
+    "PK20",
+    "PK21",
+    "PK22",
+    "PK23",
+    "PK24",
+    "PK25",
+    "PK26",
+    "PK27",
+    "PK28",
+    "PK29",
+    "PK30"
+   ],
+   "branches": [
+    {
+     "from": "PK10",
+     "stations": [
+      "MT01",
+      "MT02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arl",
+   "name": "Airport Rail Link",
+   "short": "ARL",
+   "system": "arl",
+   "color": "C4122F",
+   "textColor": "FFFFFF",
+   "pay": "Kreditkarte kontaktlos oder Token",
+   "hours": [
+    "05:30",
+    "24:00"
+   ],
+   "headway": {
+    "peak": 10,
+    "day": 13,
+    "evening": 13,
+    "night": 15
+   },
+   "fare": {
+    "model": "linear",
+    "base": 15,
+    "step": 5,
+    "max": 45
+   },
+   "termini": [
+    "Suvarnabhumi",
+    "Phaya Thai"
+   ],
+   "stations": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8"
+   ],
+   "branches": []
+  },
+  {
+   "id": "srt_dark_red",
+   "name": "SRT Dark Red Line",
+   "short": "Red",
+   "system": "srt_red",
+   "color": "8A1C22",
+   "textColor": "FFFFFF",
+   "pay": "Kreditkarte kontaktlos oder Ticket",
+   "hours": [
+    "05:30",
+    "24:00"
+   ],
+   "headway": {
+    "peak": 12,
+    "day": 15,
+    "evening": 15,
+    "night": 20
+   },
+   "fare": {
+    "model": "perkm",
+    "base": 12,
+    "perKm": 1.5,
+    "max": 42
+   },
+   "termini": [
+    "Krung Thep Aphiwat",
+    "Rangsit"
+   ],
+   "stations": [
+    "RN01",
+    "RN02",
+    "RN03",
+    "RN04",
+    "RN05",
+    "RN06",
+    "RN07",
+    "RN08",
+    "RN09",
+    "RN10"
+   ],
+   "branches": []
+  }
+ ],
+ "stations": [
+  {
+   "id": "bts_sukhumvit:N24",
+   "line": "bts_sukhumvit",
+   "code": "N24",
+   "name": "Khu Khot",
+   "nameTh": "คูคต",
+   "lat": 13.932223,
+   "lon": 100.646428
+  },
+  {
+   "id": "bts_sukhumvit:N23",
+   "line": "bts_sukhumvit",
+   "code": "N23",
+   "name": "Yaek Kor Por Aor",
+   "nameTh": "แยก คปอ.",
+   "lat": 13.925045,
+   "lon": 100.625682
+  },
+  {
+   "id": "bts_sukhumvit:N22",
+   "line": "bts_sukhumvit",
+   "code": "N22",
+   "name": "Royal Thai Air Force Museum",
+   "nameTh": "พิพิธภัณฑ์กองทัพอากาศ",
+   "lat": 13.917971,
+   "lon": 100.621691
+  },
+  {
+   "id": "bts_sukhumvit:N21",
+   "line": "bts_sukhumvit",
+   "code": "N21",
+   "name": "Bhumibol Adulyadej Hospital",
+   "nameTh": "โรงพยาบาลภูมิพลอดุลยเดช",
+   "lat": 13.910714,
+   "lon": 100.617396
+  },
+  {
+   "id": "bts_sukhumvit:N20",
+   "line": "bts_sukhumvit",
+   "code": "N20",
+   "name": "Saphan Mai",
+   "nameTh": "สะพานใหม่",
+   "lat": 13.896613,
+   "lon": 100.609077
+  },
+  {
+   "id": "bts_sukhumvit:N19",
+   "line": "bts_sukhumvit",
+   "code": "N19",
+   "name": "Sai Yud",
+   "nameTh": "สายหยุด",
+   "lat": 13.88845,
+   "lon": 100.60427
+  },
+  {
+   "id": "bts_sukhumvit:N18",
+   "line": "bts_sukhumvit",
+   "code": "N18",
+   "name": "Phahon Yothin 59",
+   "nameTh": "พหลโยธิน 59",
+   "lat": 13.882448,
+   "lon": 100.600731
+  },
+  {
+   "id": "bts_sukhumvit:N17",
+   "line": "bts_sukhumvit",
+   "code": "N17",
+   "name": "Wat Phra Sri Mahathat",
+   "nameTh": "วัดพระศรีมหาธาตุ",
+   "lat": 13.875277,
+   "lon": 100.596732
+  },
+  {
+   "id": "bts_sukhumvit:N16",
+   "line": "bts_sukhumvit",
+   "code": "N16",
+   "name": "11th Infantry Regiment",
+   "nameTh": "กรมทหารราบที่ 11",
+   "lat": 13.867578,
+   "lon": 100.591973
+  },
+  {
+   "id": "bts_sukhumvit:N15",
+   "line": "bts_sukhumvit",
+   "code": "N15",
+   "name": "Bang Bua",
+   "nameTh": "บางบัว",
+   "lat": 13.856049,
+   "lon": 100.585177
+  },
+  {
+   "id": "bts_sukhumvit:N14",
+   "line": "bts_sukhumvit",
+   "code": "N14",
+   "name": "Royal Forest Department",
+   "nameTh": "กรมป่าไม้",
+   "lat": 13.850326,
+   "lon": 100.581816
+  },
+  {
+   "id": "bts_sukhumvit:N13",
+   "line": "bts_sukhumvit",
+   "code": "N13",
+   "name": "Kasetsart University",
+   "nameTh": "มหาวิทยาลัยเกษตรศาสตร์",
+   "lat": 13.842314,
+   "lon": 100.577105
+  },
+  {
+   "id": "bts_sukhumvit:N12",
+   "line": "bts_sukhumvit",
+   "code": "N12",
+   "name": "Sena Nikhom",
+   "nameTh": "เสนานิคม",
+   "lat": 13.836411,
+   "lon": 100.573624
+  },
+  {
+   "id": "bts_sukhumvit:N11",
+   "line": "bts_sukhumvit",
+   "code": "N11",
+   "name": "Ratchayothin",
+   "nameTh": "รัชโยธิน",
+   "lat": 13.829748,
+   "lon": 100.569722
+  },
+  {
+   "id": "bts_sukhumvit:N10",
+   "line": "bts_sukhumvit",
+   "code": "N10",
+   "name": "Phahon Yothin 24",
+   "nameTh": "พหลโยธิน 24",
+   "lat": 13.824121,
+   "lon": 100.566425
+  },
+  {
+   "id": "bts_sukhumvit:N9",
+   "line": "bts_sukhumvit",
+   "code": "N9",
+   "name": "Ha Yaek Lat Phrao",
+   "nameTh": "ห้าแยกลาดพร้าว",
+   "lat": 13.816614,
+   "lon": 100.56204
+  },
+  {
+   "id": "bts_sukhumvit:N8",
+   "line": "bts_sukhumvit",
+   "code": "N8",
+   "name": "Mo Chit",
+   "nameTh": "หมอชิต",
+   "lat": 13.802652,
+   "lon": 100.553755
+  },
+  {
+   "id": "bts_sukhumvit:N7",
+   "line": "bts_sukhumvit",
+   "code": "N7",
+   "name": "Saphan Khwai",
+   "nameTh": "สะพานควาย",
+   "lat": 13.793815,
+   "lon": 100.54971
+  },
+  {
+   "id": "bts_sukhumvit:N5",
+   "line": "bts_sukhumvit",
+   "code": "N5",
+   "name": "Ari",
+   "nameTh": "อารีย์",
+   "lat": 13.779716,
+   "lon": 100.544625
+  },
+  {
+   "id": "bts_sukhumvit:N4",
+   "line": "bts_sukhumvit",
+   "code": "N4",
+   "name": "Sanam Pao",
+   "nameTh": "สนามเป้า",
+   "lat": 13.772641,
+   "lon": 100.542069
+  },
+  {
+   "id": "bts_sukhumvit:N3",
+   "line": "bts_sukhumvit",
+   "code": "N3",
+   "name": "Victory Monument",
+   "nameTh": "อนุสาวรีย์ชัยสมรภูมิ",
+   "lat": 13.762762,
+   "lon": 100.537061
+  },
+  {
+   "id": "bts_sukhumvit:N2",
+   "line": "bts_sukhumvit",
+   "code": "N2",
+   "name": "Phaya Thai",
+   "nameTh": "พญาไท",
+   "lat": 13.756966,
+   "lon": 100.533902
+  },
+  {
+   "id": "bts_sukhumvit:N1",
+   "line": "bts_sukhumvit",
+   "code": "N1",
+   "name": "Ratchathewi",
+   "nameTh": "ราชเทวี",
+   "lat": 13.751883,
+   "lon": 100.531555
+  },
+  {
+   "id": "bts_sukhumvit:CEN",
+   "line": "bts_sukhumvit",
+   "code": "CEN",
+   "name": "Siam",
+   "nameTh": "สยาม",
+   "lat": 13.745624,
+   "lon": 100.53422
+  },
+  {
+   "id": "bts_sukhumvit:E1",
+   "line": "bts_sukhumvit",
+   "code": "E1",
+   "name": "Chit Lom",
+   "nameTh": "ชิดลม",
+   "lat": 13.744097,
+   "lon": 100.543068
+  },
+  {
+   "id": "bts_sukhumvit:E2",
+   "line": "bts_sukhumvit",
+   "code": "E2",
+   "name": "Phloen Chit",
+   "nameTh": "เพลินจิต",
+   "lat": 13.743068,
+   "lon": 100.548976
+  },
+  {
+   "id": "bts_sukhumvit:E3",
+   "line": "bts_sukhumvit",
+   "code": "E3",
+   "name": "Nana",
+   "nameTh": "นานา",
+   "lat": 13.740536,
+   "lon": 100.555429
+  },
+  {
+   "id": "bts_sukhumvit:E4",
+   "line": "bts_sukhumvit",
+   "code": "E4",
+   "name": "Asok",
+   "nameTh": "อโศก",
+   "lat": 13.737004,
+   "lon": 100.560314
+  },
+  {
+   "id": "bts_sukhumvit:E5",
+   "line": "bts_sukhumvit",
+   "code": "E5",
+   "name": "Phrom Phong",
+   "nameTh": "พร้อมพงศ์",
+   "lat": 13.730608,
+   "lon": 100.569345
+  },
+  {
+   "id": "bts_sukhumvit:E6",
+   "line": "bts_sukhumvit",
+   "code": "E6",
+   "name": "Thong Lo",
+   "nameTh": "ทองหล่อ",
+   "lat": 13.724408,
+   "lon": 100.578231
+  },
+  {
+   "id": "bts_sukhumvit:E7",
+   "line": "bts_sukhumvit",
+   "code": "E7",
+   "name": "Ekkamai",
+   "nameTh": "เอกมัย",
+   "lat": 13.719545,
+   "lon": 100.585134
+  },
+  {
+   "id": "bts_sukhumvit:E8",
+   "line": "bts_sukhumvit",
+   "code": "E8",
+   "name": "Phra Khanong",
+   "nameTh": "พระโขนง",
+   "lat": 13.715174,
+   "lon": 100.591237
+  },
+  {
+   "id": "bts_sukhumvit:E9",
+   "line": "bts_sukhumvit",
+   "code": "E9",
+   "name": "On Nut",
+   "nameTh": "อ่อนนุช",
+   "lat": 13.705587,
+   "lon": 100.60104
+  },
+  {
+   "id": "bts_sukhumvit:E10",
+   "line": "bts_sukhumvit",
+   "code": "E10",
+   "name": "Bang Chak",
+   "nameTh": "บางจาก",
+   "lat": 13.696755,
+   "lon": 100.605348
+  },
+  {
+   "id": "bts_sukhumvit:E11",
+   "line": "bts_sukhumvit",
+   "code": "E11",
+   "name": "Punnawithi",
+   "nameTh": "ปุณณวิถี",
+   "lat": 13.687216,
+   "lon": 100.609691
+  },
+  {
+   "id": "bts_sukhumvit:E12",
+   "line": "bts_sukhumvit",
+   "code": "E12",
+   "name": "Udom Suk",
+   "nameTh": "อุดมสุข",
+   "lat": 13.679895,
+   "lon": 100.609475
+  },
+  {
+   "id": "bts_sukhumvit:E13",
+   "line": "bts_sukhumvit",
+   "code": "E13",
+   "name": "Bang Na",
+   "nameTh": "นางนา",
+   "lat": 13.668204,
+   "lon": 100.60464
+  },
+  {
+   "id": "bts_sukhumvit:E14",
+   "line": "bts_sukhumvit",
+   "code": "E14",
+   "name": "Bearing",
+   "nameTh": "แบริ่ง",
+   "lat": 13.661192,
+   "lon": 100.601781
+  },
+  {
+   "id": "bts_sukhumvit:E15",
+   "line": "bts_sukhumvit",
+   "code": "E15",
+   "name": "Samrong",
+   "nameTh": "สำโรง",
+   "lat": 13.646487,
+   "lon": 100.595786
+  },
+  {
+   "id": "bts_sukhumvit:E16",
+   "line": "bts_sukhumvit",
+   "code": "E16",
+   "name": "Pu Chao",
+   "nameTh": "ปู่เจ้า",
+   "lat": 13.637277,
+   "lon": 100.592006
+  },
+  {
+   "id": "bts_sukhumvit:E17",
+   "line": "bts_sukhumvit",
+   "code": "E17",
+   "name": "Chang Erawan",
+   "nameTh": "ช้างเอราวัณ",
+   "lat": 13.621594,
+   "lon": 100.59016
+  },
+  {
+   "id": "bts_sukhumvit:E18",
+   "line": "bts_sukhumvit",
+   "code": "E18",
+   "name": "Royal Thai Naval Academy",
+   "nameTh": "โรงเรียนนายเรือ",
+   "lat": 13.608419,
+   "lon": 100.594927
+  },
+  {
+   "id": "bts_sukhumvit:E19",
+   "line": "bts_sukhumvit",
+   "code": "E19",
+   "name": "Pak Nam",
+   "nameTh": "ปากน้ำ",
+   "lat": 13.602124,
+   "lon": 100.597092
+  },
+  {
+   "id": "bts_sukhumvit:E20",
+   "line": "bts_sukhumvit",
+   "code": "E20",
+   "name": "Srinagarindra",
+   "nameTh": "ศรีนครินทร์",
+   "lat": 13.591997,
+   "lon": 100.609035
+  },
+  {
+   "id": "bts_sukhumvit:E21",
+   "line": "bts_sukhumvit",
+   "code": "E21",
+   "name": "Phraek Sa",
+   "nameTh": "แพรกษา",
+   "lat": 13.584192,
+   "lon": 100.607905
+  },
+  {
+   "id": "bts_sukhumvit:E22",
+   "line": "bts_sukhumvit",
+   "code": "E22",
+   "name": "Sai Luat",
+   "nameTh": "สายลวด",
+   "lat": 13.577775,
+   "lon": 100.605461
+  },
+  {
+   "id": "bts_sukhumvit:E23",
+   "line": "bts_sukhumvit",
+   "code": "E23",
+   "name": "Kheha",
+   "nameTh": "เคหะฯ",
+   "lat": 13.567687,
+   "lon": 100.607694
+  },
+  {
+   "id": "bts_silom:W1",
+   "line": "bts_silom",
+   "code": "W1",
+   "name": "National Stadium",
+   "nameTh": "สนามกีฬาแห่งชาติ",
+   "lat": 13.746483,
+   "lon": 100.529078
+  },
+  {
+   "id": "bts_silom:CEN",
+   "line": "bts_silom",
+   "code": "CEN",
+   "name": "Siam",
+   "nameTh": "สยาม",
+   "lat": 13.745624,
+   "lon": 100.53422
+  },
+  {
+   "id": "bts_silom:S1",
+   "line": "bts_silom",
+   "code": "S1",
+   "name": "Ratchadamri",
+   "nameTh": "ราชดำริ",
+   "lat": 13.739434,
+   "lon": 100.539447
+  },
+  {
+   "id": "bts_silom:S2",
+   "line": "bts_silom",
+   "code": "S2",
+   "name": "Sala Daeng",
+   "nameTh": "ศาลาแดง",
+   "lat": 13.728566,
+   "lon": 100.534365
+  },
+  {
+   "id": "bts_silom:S3",
+   "line": "bts_silom",
+   "code": "S3",
+   "name": "Chong Nonsi",
+   "nameTh": "ช่องนนทรี",
+   "lat": 13.722886,
+   "lon": 100.529792
+  },
+  {
+   "id": "bts_silom:S4",
+   "line": "bts_silom",
+   "code": "S4",
+   "name": "Saint Louis",
+   "nameTh": "เซนต์หลุยส์",
+   "lat": 13.720816,
+   "lon": 100.526686
+  },
+  {
+   "id": "bts_silom:S5",
+   "line": "bts_silom",
+   "code": "S5",
+   "name": "Surasak",
+   "nameTh": "สุรศักดิ์",
+   "lat": 13.719268,
+   "lon": 100.521462
+  },
+  {
+   "id": "bts_silom:S6",
+   "line": "bts_silom",
+   "code": "S6",
+   "name": "Saphan Taksin",
+   "nameTh": "สะพานตากสิน",
+   "lat": 13.718778,
+   "lon": 100.514213
+  },
+  {
+   "id": "bts_silom:S7",
+   "line": "bts_silom",
+   "code": "S7",
+   "name": "Krung Thon Buri",
+   "nameTh": "กรุงธนบุรี",
+   "lat": 13.720931,
+   "lon": 100.502718
+  },
+  {
+   "id": "bts_silom:S8",
+   "line": "bts_silom",
+   "code": "S8",
+   "name": "Wongwian Yai",
+   "nameTh": "วงเวียนใหญ่",
+   "lat": 13.721082,
+   "lon": 100.495159
+  },
+  {
+   "id": "bts_silom:S9",
+   "line": "bts_silom",
+   "code": "S9",
+   "name": "Pho Nimit",
+   "nameTh": "โพธิ์นิมิตร",
+   "lat": 13.719243,
+   "lon": 100.485968
+  },
+  {
+   "id": "bts_silom:S10",
+   "line": "bts_silom",
+   "code": "S10",
+   "name": "Talat Phlu",
+   "nameTh": "ตลาดพลู",
+   "lat": 13.71422,
+   "lon": 100.476691
+  },
+  {
+   "id": "bts_silom:S11",
+   "line": "bts_silom",
+   "code": "S11",
+   "name": "Wutthakat",
+   "nameTh": "วุฒากาศ",
+   "lat": 13.713022,
+   "lon": 100.468919
+  },
+  {
+   "id": "bts_silom:S12",
+   "line": "bts_silom",
+   "code": "S12",
+   "name": "Bang Wa",
+   "nameTh": "บางหว้า",
+   "lat": 13.720811,
+   "lon": 100.457781
+  },
+  {
+   "id": "bts_gold:G1",
+   "line": "bts_gold",
+   "code": "G1",
+   "name": "Krung Thon Buri",
+   "nameTh": "กรุงธนบุรี",
+   "lat": 13.721106,
+   "lon": 100.503715
+  },
+  {
+   "id": "bts_gold:G2",
+   "line": "bts_gold",
+   "code": "G2",
+   "name": "Charoen Nakhon",
+   "nameTh": "เจริญนคร",
+   "lat": 13.726462,
+   "lon": 100.509069
+  },
+  {
+   "id": "bts_gold:G3",
+   "line": "bts_gold",
+   "code": "G3",
+   "name": "Khlong San",
+   "nameTh": "คลองสาน",
+   "lat": 13.730307,
+   "lon": 100.507721
+  },
+  {
+   "id": "mrt_blue:BL38",
+   "line": "mrt_blue",
+   "code": "BL38",
+   "name": "Lak Song",
+   "nameTh": "หลักสอง",
+   "lat": 13.710877,
+   "lon": 100.409485
+  },
+  {
+   "id": "mrt_blue:BL37",
+   "line": "mrt_blue",
+   "code": "BL37",
+   "name": "Bang Khae",
+   "nameTh": "บางแค",
+   "lat": 13.711944,
+   "lon": 100.422337
+  },
+  {
+   "id": "mrt_blue:BL36",
+   "line": "mrt_blue",
+   "code": "BL36",
+   "name": "Phasi Charoen",
+   "nameTh": "ภาษีเจริญ",
+   "lat": 13.71291,
+   "lon": 100.434326
+  },
+  {
+   "id": "mrt_blue:BL35",
+   "line": "mrt_blue",
+   "code": "BL35",
+   "name": "Phetkasem 48",
+   "nameTh": "เพชรเกษม 48",
+   "lat": 13.715559,
+   "lon": 100.445451
+  },
+  {
+   "id": "mrt_blue:BL34",
+   "line": "mrt_blue",
+   "code": "BL34",
+   "name": "Bang Wa",
+   "nameTh": "บางหว้า",
+   "lat": 13.72027,
+   "lon": 100.457023
+  },
+  {
+   "id": "mrt_blue:BL33",
+   "line": "mrt_blue",
+   "code": "BL33",
+   "name": "Bang Phai",
+   "nameTh": "บางไผ่",
+   "lat": 13.724618,
+   "lon": 100.465079
+  },
+  {
+   "id": "mrt_blue:BL01",
+   "line": "mrt_blue",
+   "code": "BL01",
+   "name": "Tha Phra",
+   "nameTh": "ท่าพระ",
+   "lat": 13.729647,
+   "lon": 100.474042
+  },
+  {
+   "id": "mrt_blue:BL02",
+   "line": "mrt_blue",
+   "code": "BL02",
+   "name": "Charan 13",
+   "nameTh": "จรัญฯ 13",
+   "lat": 13.740171,
+   "lon": 100.470709
+  },
+  {
+   "id": "mrt_blue:BL03",
+   "line": "mrt_blue",
+   "code": "BL03",
+   "name": "Fai Chai",
+   "nameTh": "ไฟฉาย",
+   "lat": 13.755801,
+   "lon": 100.46932
+  },
+  {
+   "id": "mrt_blue:BL04",
+   "line": "mrt_blue",
+   "code": "BL04",
+   "name": "Bang Khun Non",
+   "nameTh": "บางขุนนนท์",
+   "lat": 13.763325,
+   "lon": 100.473296
+  },
+  {
+   "id": "mrt_blue:BL05",
+   "line": "mrt_blue",
+   "code": "BL05",
+   "name": "Bang Yi Khan",
+   "nameTh": "บางยี่ขัน",
+   "lat": 13.777382,
+   "lon": 100.485256
+  },
+  {
+   "id": "mrt_blue:BL06",
+   "line": "mrt_blue",
+   "code": "BL06",
+   "name": "Sirindhorn",
+   "nameTh": "สิรินธร",
+   "lat": 13.783887,
+   "lon": 100.493347
+  },
+  {
+   "id": "mrt_blue:BL07",
+   "line": "mrt_blue",
+   "code": "BL07",
+   "name": "Bang Phlat",
+   "nameTh": "บางพลัด",
+   "lat": 13.792411,
+   "lon": 100.504888
+  },
+  {
+   "id": "mrt_blue:BL08",
+   "line": "mrt_blue",
+   "code": "BL08",
+   "name": "Bang O",
+   "nameTh": "บางอ้อ",
+   "lat": 13.79901,
+   "lon": 100.509801
+  },
+  {
+   "id": "mrt_blue:BL09",
+   "line": "mrt_blue",
+   "code": "BL09",
+   "name": "Bang Pho",
+   "nameTh": "บางโพ",
+   "lat": 13.806391,
+   "lon": 100.521613
+  },
+  {
+   "id": "mrt_blue:BL10",
+   "line": "mrt_blue",
+   "code": "BL10",
+   "name": "Tao Poon",
+   "nameTh": "เตาปูน",
+   "lat": 13.806163,
+   "lon": 100.530775
+  },
+  {
+   "id": "mrt_blue:BL11",
+   "line": "mrt_blue",
+   "code": "BL11",
+   "name": "Bang Sue",
+   "nameTh": "บางซื่อ",
+   "lat": 13.802392,
+   "lon": 100.541046
+  },
+  {
+   "id": "mrt_blue:BL12",
+   "line": "mrt_blue",
+   "code": "BL12",
+   "name": "Kamphaeng Phet",
+   "nameTh": "กำแพงเพชร",
+   "lat": 13.797766,
+   "lon": 100.548196
+  },
+  {
+   "id": "mrt_blue:BL13",
+   "line": "mrt_blue",
+   "code": "BL13",
+   "name": "Chatuchak Park",
+   "nameTh": "สวนจตุจักร",
+   "lat": 13.802964,
+   "lon": 100.553285
+  },
+  {
+   "id": "mrt_blue:BL14",
+   "line": "mrt_blue",
+   "code": "BL14",
+   "name": "Phahon Yothin",
+   "nameTh": "พหลโยธิน",
+   "lat": 13.812881,
+   "lon": 100.561463
+  },
+  {
+   "id": "mrt_blue:BL15",
+   "line": "mrt_blue",
+   "code": "BL15",
+   "name": "Lat Phrao",
+   "nameTh": "ลาดพร้าว",
+   "lat": 13.806503,
+   "lon": 100.57287
+  },
+  {
+   "id": "mrt_blue:BL16",
+   "line": "mrt_blue",
+   "code": "BL16",
+   "name": "Ratchadaphisek",
+   "nameTh": "รัชดาภิเษก",
+   "lat": 13.79897,
+   "lon": 100.574633
+  },
+  {
+   "id": "mrt_blue:BL17",
+   "line": "mrt_blue",
+   "code": "BL17",
+   "name": "Sutthisan",
+   "nameTh": "สุทธิสาร",
+   "lat": 13.789493,
+   "lon": 100.57408
+  },
+  {
+   "id": "mrt_blue:BL18",
+   "line": "mrt_blue",
+   "code": "BL18",
+   "name": "Huai Khwang",
+   "nameTh": "ห้วยขวาง",
+   "lat": 13.778688,
+   "lon": 100.573566
+  },
+  {
+   "id": "mrt_blue:BL19",
+   "line": "mrt_blue",
+   "code": "BL19",
+   "name": "Thailand Cultural Centre",
+   "nameTh": "ศูนย์วัฒนธรรมแห่งประเทศไทย",
+   "lat": 13.766049,
+   "lon": 100.570268
+  },
+  {
+   "id": "mrt_blue:BL20",
+   "line": "mrt_blue",
+   "code": "BL20",
+   "name": "Phra Ram 9",
+   "nameTh": "พระราม 9",
+   "lat": 13.757421,
+   "lon": 100.565366
+  },
+  {
+   "id": "mrt_blue:BL21",
+   "line": "mrt_blue",
+   "code": "BL21",
+   "name": "Phetchaburi",
+   "nameTh": "เพชรบุรี",
+   "lat": 13.749135,
+   "lon": 100.563433
+  },
+  {
+   "id": "mrt_blue:BL22",
+   "line": "mrt_blue",
+   "code": "BL22",
+   "name": "Sukhumvit",
+   "nameTh": "สุขุมวิท",
+   "lat": 13.737673,
+   "lon": 100.56132
+  },
+  {
+   "id": "mrt_blue:BL23",
+   "line": "mrt_blue",
+   "code": "BL23",
+   "name": "Queen Sirikit National Convention Centre",
+   "nameTh": "ศูนย์การประชุมแห่งชาติสิริกิติ์",
+   "lat": 13.722672,
+   "lon": 100.559913
+  },
+  {
+   "id": "mrt_blue:BL24",
+   "line": "mrt_blue",
+   "code": "BL24",
+   "name": "Khlong Toei",
+   "nameTh": "คลองเตย",
+   "lat": 13.722126,
+   "lon": 100.55437
+  },
+  {
+   "id": "mrt_blue:BL25",
+   "line": "mrt_blue",
+   "code": "BL25",
+   "name": "Lumphini",
+   "nameTh": "ลุมพินี",
+   "lat": 13.725607,
+   "lon": 100.545725
+  },
+  {
+   "id": "mrt_blue:BL26",
+   "line": "mrt_blue",
+   "code": "BL26",
+   "name": "Si Lom",
+   "nameTh": "สีลม",
+   "lat": 13.729198,
+   "lon": 100.53707
+  },
+  {
+   "id": "mrt_blue:BL27",
+   "line": "mrt_blue",
+   "code": "BL27",
+   "name": "Sam Yan",
+   "nameTh": "สามย่าน",
+   "lat": 13.732061,
+   "lon": 100.530121
+  },
+  {
+   "id": "mrt_blue:BL28",
+   "line": "mrt_blue",
+   "code": "BL28",
+   "name": "Hua Lamphong",
+   "nameTh": "หัวลำโพง",
+   "lat": 13.737571,
+   "lon": 100.517135
+  },
+  {
+   "id": "mrt_blue:BL29",
+   "line": "mrt_blue",
+   "code": "BL29",
+   "name": "Wat Mangkon",
+   "nameTh": "วัดมังกร",
+   "lat": 13.742209,
+   "lon": 100.50991
+  },
+  {
+   "id": "mrt_blue:BL30",
+   "line": "mrt_blue",
+   "code": "BL30",
+   "name": "Sam Yot",
+   "nameTh": "สามยอด",
+   "lat": 13.747,
+   "lon": 100.502302
+  },
+  {
+   "id": "mrt_blue:BL31",
+   "line": "mrt_blue",
+   "code": "BL31",
+   "name": "Sanam Chai",
+   "nameTh": "สนามไชย",
+   "lat": 13.744326,
+   "lon": 100.494624
+  },
+  {
+   "id": "mrt_blue:BL32",
+   "line": "mrt_blue",
+   "code": "BL32",
+   "name": "Itsaraphap",
+   "nameTh": "อิสรภาพ",
+   "lat": 13.738364,
+   "lon": 100.4857
+  },
+  {
+   "id": "mrt_purple:PP01",
+   "line": "mrt_purple",
+   "code": "PP01",
+   "name": "Khlong Bang Phai",
+   "nameTh": "คลองบางไผ่",
+   "lat": 13.892434,
+   "lon": 100.408216
+  },
+  {
+   "id": "mrt_purple:PP02",
+   "line": "mrt_purple",
+   "code": "PP02",
+   "name": "Talad Bang Yai",
+   "nameTh": "ตลาดบางใหญ่",
+   "lat": 13.881012,
+   "lon": 100.409287
+  },
+  {
+   "id": "mrt_purple:PP03",
+   "line": "mrt_purple",
+   "code": "PP03",
+   "name": "Sam Yaek Bang Yai",
+   "nameTh": "สามแยกบางใหญ่",
+   "lat": 13.874675,
+   "lon": 100.419362
+  },
+  {
+   "id": "mrt_purple:PP04",
+   "line": "mrt_purple",
+   "code": "PP04",
+   "name": "Bang Phlu",
+   "nameTh": "บางพลู",
+   "lat": 13.875768,
+   "lon": 100.433801
+  },
+  {
+   "id": "mrt_purple:PP05",
+   "line": "mrt_purple",
+   "code": "PP05",
+   "name": "Bang Rak Yai",
+   "nameTh": "บางรักใหญ่",
+   "lat": 13.876607,
+   "lon": 100.444936
+  },
+  {
+   "id": "mrt_purple:PP06",
+   "line": "mrt_purple",
+   "code": "PP06",
+   "name": "Bang Rak Noi Tha It",
+   "nameTh": "บางรักน้อยท่าอิฐ",
+   "lat": 13.874808,
+   "lon": 100.455965
+  },
+  {
+   "id": "mrt_purple:PP07",
+   "line": "mrt_purple",
+   "code": "PP07",
+   "name": "Sai Ma",
+   "nameTh": "ไทรม้า",
+   "lat": 13.870511,
+   "lon": 100.466692
+  },
+  {
+   "id": "mrt_purple:PP08",
+   "line": "mrt_purple",
+   "code": "PP08",
+   "name": "Phra Nang Klao Bridge",
+   "nameTh": "สะพานพระนั่งเกล้า",
+   "lat": 13.87029,
+   "lon": 100.480128
+  },
+  {
+   "id": "mrt_purple:PP09",
+   "line": "mrt_purple",
+   "code": "PP09",
+   "name": "Yaek Nonthaburi 1",
+   "nameTh": "แยกนนทบุรี 1",
+   "lat": 13.865961,
+   "lon": 100.494077
+  },
+  {
+   "id": "mrt_purple:PP10",
+   "line": "mrt_purple",
+   "code": "PP10",
+   "name": "Bang Krasor",
+   "nameTh": "บางกระสอ",
+   "lat": 13.861653,
+   "lon": 100.504652
+  },
+  {
+   "id": "mrt_purple:PP11",
+   "line": "mrt_purple",
+   "code": "PP11",
+   "name": "Nonthaburi Civic Center",
+   "nameTh": "ศูนย์ราชการนนทบุรี",
+   "lat": 13.860174,
+   "lon": 100.513067
+  },
+  {
+   "id": "mrt_purple:PP12",
+   "line": "mrt_purple",
+   "code": "PP12",
+   "name": "Ministry of Public Health",
+   "nameTh": "กระทรวงสาธารณสุข",
+   "lat": 13.848531,
+   "lon": 100.514715
+  },
+  {
+   "id": "mrt_purple:PP13",
+   "line": "mrt_purple",
+   "code": "PP13",
+   "name": "Yaek Tiwanon",
+   "nameTh": "แยกติวานนท์",
+   "lat": 13.839529,
+   "lon": 100.514968
+  },
+  {
+   "id": "mrt_purple:PP14",
+   "line": "mrt_purple",
+   "code": "PP14",
+   "name": "Wong Sawang",
+   "nameTh": "วงศ์สว่าง",
+   "lat": 13.829864,
+   "lon": 100.526496
+  },
+  {
+   "id": "mrt_purple:PP15",
+   "line": "mrt_purple",
+   "code": "PP15",
+   "name": "Bang Son",
+   "nameTh": "บางซ่อน",
+   "lat": 13.820081,
+   "lon": 100.532458
+  },
+  {
+   "id": "mrt_purple:PP16",
+   "line": "mrt_purple",
+   "code": "PP16",
+   "name": "Tao Poon",
+   "nameTh": "เตาปูน",
+   "lat": 13.806163,
+   "lon": 100.530775
+  },
+  {
+   "id": "mrt_yellow:YL01",
+   "line": "mrt_yellow",
+   "code": "YL01",
+   "name": "Lat Phrao",
+   "nameTh": "ลาดพร้าว",
+   "lat": 13.806983,
+   "lon": 100.574785
+  },
+  {
+   "id": "mrt_yellow:YL02",
+   "line": "mrt_yellow",
+   "code": "YL02",
+   "name": "Phawana",
+   "nameTh": "ภาวนา",
+   "lat": 13.800164,
+   "lon": 100.584195
+  },
+  {
+   "id": "mrt_yellow:YL03",
+   "line": "mrt_yellow",
+   "code": "YL03",
+   "name": "Chok Chai 4",
+   "nameTh": "โชคชัย 4",
+   "lat": 13.794425,
+   "lon": 100.59443
+  },
+  {
+   "id": "mrt_yellow:YL04",
+   "line": "mrt_yellow",
+   "code": "YL04",
+   "name": "Lat Phrao 71",
+   "nameTh": "ลาดพร้าว 71",
+   "lat": 13.787092,
+   "lon": 100.607573
+  },
+  {
+   "id": "mrt_yellow:YL05",
+   "line": "mrt_yellow",
+   "code": "YL05",
+   "name": "Lat Phrao 83",
+   "nameTh": "ลาดพร้าว 83",
+   "lat": 13.7837,
+   "lon": 100.613658
+  },
+  {
+   "id": "mrt_yellow:YL06",
+   "line": "mrt_yellow",
+   "code": "YL06",
+   "name": "Mahat Thai",
+   "nameTh": "มหาดไทย",
+   "lat": 13.778368,
+   "lon": 100.62316
+  },
+  {
+   "id": "mrt_yellow:YL07",
+   "line": "mrt_yellow",
+   "code": "YL07",
+   "name": "Lat Phrao 101",
+   "nameTh": "ลาดพร้าว 101",
+   "lat": 13.774633,
+   "lon": 100.629842
+  },
+  {
+   "id": "mrt_yellow:YL08",
+   "line": "mrt_yellow",
+   "code": "YL08",
+   "name": "Bang Kapi",
+   "nameTh": "บางกะปิ",
+   "lat": 13.769075,
+   "lon": 100.639769
+  },
+  {
+   "id": "mrt_yellow:YL09",
+   "line": "mrt_yellow",
+   "code": "YL09",
+   "name": "Yaek Lam Sali",
+   "nameTh": "แยกลำสาลี",
+   "lat": 13.761819,
+   "lon": 100.645572
+  },
+  {
+   "id": "mrt_yellow:YL10",
+   "line": "mrt_yellow",
+   "code": "YL10",
+   "name": "Si Kritha",
+   "nameTh": "ศรีกรีฑา",
+   "lat": 13.750411,
+   "lon": 100.644788
+  },
+  {
+   "id": "mrt_yellow:YL11",
+   "line": "mrt_yellow",
+   "code": "YL11",
+   "name": "Hua Mak",
+   "nameTh": "หัวหมาก",
+   "lat": 13.736127,
+   "lon": 100.641169
+  },
+  {
+   "id": "mrt_yellow:YL12",
+   "line": "mrt_yellow",
+   "code": "YL12",
+   "name": "Kalantan",
+   "nameTh": "กลันตัน",
+   "lat": 13.725271,
+   "lon": 100.64178
+  },
+  {
+   "id": "mrt_yellow:YL13",
+   "line": "mrt_yellow",
+   "code": "YL13",
+   "name": "Si Nut",
+   "nameTh": "ศรีนุช",
+   "lat": 13.711097,
+   "lon": 100.644196
+  },
+  {
+   "id": "mrt_yellow:YL14",
+   "line": "mrt_yellow",
+   "code": "YL14",
+   "name": "Srinagarindra 38",
+   "nameTh": "ศรีนครินทร์ 38",
+   "lat": 13.701122,
+   "lon": 100.646473
+  },
+  {
+   "id": "mrt_yellow:YL15",
+   "line": "mrt_yellow",
+   "code": "YL15",
+   "name": "Suan Luang Rama IX",
+   "nameTh": "สวนหลวง ร.9",
+   "lat": 13.690861,
+   "lon": 100.647083
+  },
+  {
+   "id": "mrt_yellow:YL16",
+   "line": "mrt_yellow",
+   "code": "YL16",
+   "name": "Si Udom",
+   "nameTh": "ศรีอุดม",
+   "lat": 13.676588,
+   "lon": 100.646216
+  },
+  {
+   "id": "mrt_yellow:YL17",
+   "line": "mrt_yellow",
+   "code": "YL17",
+   "name": "Si Iam",
+   "nameTh": "ศรีเอี่ยม",
+   "lat": 13.667686,
+   "lon": 100.645068
+  },
+  {
+   "id": "mrt_yellow:YL18",
+   "line": "mrt_yellow",
+   "code": "YL18",
+   "name": "Si La Salle",
+   "nameTh": "ศรีลาซาล",
+   "lat": 13.654975,
+   "lon": 100.642161
+  },
+  {
+   "id": "mrt_yellow:YL19",
+   "line": "mrt_yellow",
+   "code": "YL19",
+   "name": "Si Bearing",
+   "nameTh": "ศรีแบริ่ง",
+   "lat": 13.643491,
+   "lon": 100.636274
+  },
+  {
+   "id": "mrt_yellow:YL20",
+   "line": "mrt_yellow",
+   "code": "YL20",
+   "name": "Si Dan",
+   "nameTh": "ศรีด่าน",
+   "lat": 13.633102,
+   "lon": 100.63011
+  },
+  {
+   "id": "mrt_yellow:YL21",
+   "line": "mrt_yellow",
+   "code": "YL21",
+   "name": "Si Thepha",
+   "nameTh": "ศรีเทพา",
+   "lat": 13.629843,
+   "lon": 100.622688
+  },
+  {
+   "id": "mrt_yellow:YL22",
+   "line": "mrt_yellow",
+   "code": "YL22",
+   "name": "Thipphawan",
+   "nameTh": "ทิพวัล",
+   "lat": 13.636727,
+   "lon": 100.609896
+  },
+  {
+   "id": "mrt_yellow:YL23",
+   "line": "mrt_yellow",
+   "code": "YL23",
+   "name": "Samrong",
+   "nameTh": "สำโรง",
+   "lat": 13.645016,
+   "lon": 100.596604
+  },
+  {
+   "id": "mrt_pink:PK01",
+   "line": "mrt_pink",
+   "code": "PK01",
+   "name": "Nonthaburi Civic Center",
+   "nameTh": "ศูนย์ราชการนนทบุรี",
+   "lat": 13.859722,
+   "lon": 100.518116
+  },
+  {
+   "id": "mrt_pink:PK02",
+   "line": "mrt_pink",
+   "code": "PK02",
+   "name": "Khae Rai",
+   "nameTh": "แคราย",
+   "lat": 13.862659,
+   "lon": 100.520654
+  },
+  {
+   "id": "mrt_pink:PK03",
+   "line": "mrt_pink",
+   "code": "PK03",
+   "name": "Sanambin Nam",
+   "nameTh": "สนามบินน้ำ",
+   "lat": 13.874136,
+   "lon": 100.516321
+  },
+  {
+   "id": "mrt_pink:PK04",
+   "line": "mrt_pink",
+   "code": "PK04",
+   "name": "Samakkhi",
+   "nameTh": "สามัคคี",
+   "lat": 13.889278,
+   "lon": 100.510574
+  },
+  {
+   "id": "mrt_pink:PK05",
+   "line": "mrt_pink",
+   "code": "PK05",
+   "name": "Royal Irrigation Department",
+   "nameTh": "กรมชลประทาน",
+   "lat": 13.898566,
+   "lon": 100.507089
+  },
+  {
+   "id": "mrt_pink:PK06",
+   "line": "mrt_pink",
+   "code": "PK06",
+   "name": "Yaek Pak Kret",
+   "nameTh": "แยกปากเกร็ด",
+   "lat": 13.906199,
+   "lon": 100.505395
+  },
+  {
+   "id": "mrt_pink:PK07",
+   "line": "mrt_pink",
+   "code": "PK07",
+   "name": "Pak Kret Bypass",
+   "nameTh": "เลี่ยงเมืองปากเกร็ด",
+   "lat": 13.906496,
+   "lon": 100.515577
+  },
+  {
+   "id": "mrt_pink:PK08",
+   "line": "mrt_pink",
+   "code": "PK08",
+   "name": "Chaeng Watthana-Pak Kret 28",
+   "nameTh": "แจ้งวัฒนะ-ปากเกร็ด 28",
+   "lat": 13.904158,
+   "lon": 100.52926
+  },
+  {
+   "id": "mrt_pink:PK09",
+   "line": "mrt_pink",
+   "code": "PK09",
+   "name": "Si Rat",
+   "nameTh": "ศรีรัช",
+   "lat": 13.900574,
+   "lon": 100.540008
+  },
+  {
+   "id": "mrt_pink:PK10",
+   "line": "mrt_pink",
+   "code": "PK10",
+   "name": "Mueang Thong Thani",
+   "nameTh": "เมืองทองธานี",
+   "lat": 13.897428,
+   "lon": 100.548447
+  },
+  {
+   "id": "mrt_pink:PK11",
+   "line": "mrt_pink",
+   "code": "PK11",
+   "name": "Chaeng Watthana 14",
+   "nameTh": "แจ้งวัฒนะ 14",
+   "lat": 13.893304,
+   "lon": 100.56015
+  },
+  {
+   "id": "mrt_pink:PK12",
+   "line": "mrt_pink",
+   "code": "PK12",
+   "name": "Government Complex",
+   "nameTh": "ศูนย์ราชการเฉลิมพระเกียรติ",
+   "lat": 13.890765,
+   "lon": 100.567352
+  },
+  {
+   "id": "mrt_pink:PK13",
+   "line": "mrt_pink",
+   "code": "PK13",
+   "name": "National Telecom",
+   "nameTh": "โทรคมนาคมแห่งชาติ",
+   "lat": 13.887576,
+   "lon": 100.575714
+  },
+  {
+   "id": "mrt_pink:PK14",
+   "line": "mrt_pink",
+   "code": "PK14",
+   "name": "Lak Si",
+   "nameTh": "หลักสี่",
+   "lat": 13.884079,
+   "lon": 100.582686
+  },
+  {
+   "id": "mrt_pink:PK15",
+   "line": "mrt_pink",
+   "code": "PK15",
+   "name": "Rajabhat Phranakhon",
+   "nameTh": "ราชภัฏพระนคร",
+   "lat": 13.879939,
+   "lon": 100.589296
+  },
+  {
+   "id": "mrt_pink:PK16",
+   "line": "mrt_pink",
+   "code": "PK16",
+   "name": "Wat Phra Sri Mahathat",
+   "nameTh": "วัดพระศรีมหาธาตุ",
+   "lat": 13.874362,
+   "lon": 100.597205
+  },
+  {
+   "id": "mrt_pink:PK17",
+   "line": "mrt_pink",
+   "code": "PK17",
+   "name": "Ram Inthra 3",
+   "nameTh": "รามอินทรา 3",
+   "lat": 13.870954,
+   "lon": 100.60262
+  },
+  {
+   "id": "mrt_pink:PK18",
+   "line": "mrt_pink",
+   "code": "PK18",
+   "name": "Lat Pla Khao",
+   "nameTh": "ลาดปลาเค้า",
+   "lat": 13.862796,
+   "lon": 100.617815
+  },
+  {
+   "id": "mrt_pink:PK19",
+   "line": "mrt_pink",
+   "code": "PK19",
+   "name": "Ram Inthra Kor Mor 4",
+   "nameTh": "รามอินทรา กม.4",
+   "lat": 13.858312,
+   "lon": 100.626131
+  },
+  {
+   "id": "mrt_pink:PK20",
+   "line": "mrt_pink",
+   "code": "PK20",
+   "name": "Maiyalap",
+   "nameTh": "มัยลาภ",
+   "lat": 13.855015,
+   "lon": 100.632226
+  },
+  {
+   "id": "mrt_pink:PK21",
+   "line": "mrt_pink",
+   "code": "PK21",
+   "name": "Vacharaphol",
+   "nameTh": "วัชรพล",
+   "lat": 13.849264,
+   "lon": 100.642879
+  },
+  {
+   "id": "mrt_pink:PK22",
+   "line": "mrt_pink",
+   "code": "PK22",
+   "name": "Ram Inthra Kor Mor 6",
+   "nameTh": "รามอินทรา กม.6",
+   "lat": 13.845267,
+   "lon": 100.650244
+  },
+  {
+   "id": "mrt_pink:PK23",
+   "line": "mrt_pink",
+   "code": "PK23",
+   "name": "Khu Bon",
+   "nameTh": "คู้บอน",
+   "lat": 13.840625,
+   "lon": 100.658787
+  },
+  {
+   "id": "mrt_pink:PK24",
+   "line": "mrt_pink",
+   "code": "PK24",
+   "name": "Ram Inthra Kor Mor 9",
+   "nameTh": "รามอินทรา กม.9",
+   "lat": 13.833787,
+   "lon": 100.667575
+  },
+  {
+   "id": "mrt_pink:PK25",
+   "line": "mrt_pink",
+   "code": "PK25",
+   "name": "Outer Ring Road-Ram Inthra",
+   "nameTh": "วงแหวนรามอินทรา",
+   "lat": 13.824453,
+   "lon": 100.67721
+  },
+  {
+   "id": "mrt_pink:PK26",
+   "line": "mrt_pink",
+   "code": "PK26",
+   "name": "Nopparat",
+   "nameTh": "นพรัตน์",
+   "lat": 13.816531,
+   "lon": 100.685651
+  },
+  {
+   "id": "mrt_pink:PK27",
+   "line": "mrt_pink",
+   "code": "PK27",
+   "name": "Bang Chan",
+   "nameTh": "บางชัน",
+   "lat": 13.812724,
+   "lon": 100.702937
+  },
+  {
+   "id": "mrt_pink:PK28",
+   "line": "mrt_pink",
+   "code": "PK28",
+   "name": "Setthabutbamphen",
+   "nameTh": "เศรษฐบุตรบำเพ็ญ",
+   "lat": 13.812694,
+   "lon": 100.712629
+  },
+  {
+   "id": "mrt_pink:PK29",
+   "line": "mrt_pink",
+   "code": "PK29",
+   "name": "Min Buri Market",
+   "nameTh": "ตลาดมีนบุรี",
+   "lat": 13.812513,
+   "lon": 100.725838
+  },
+  {
+   "id": "mrt_pink:PK30",
+   "line": "mrt_pink",
+   "code": "PK30",
+   "name": "Min Buri",
+   "nameTh": "มีนบุรี",
+   "lat": 13.808414,
+   "lon": 100.732691
+  },
+  {
+   "id": "mrt_pink:MT01",
+   "line": "mrt_pink",
+   "code": "MT01",
+   "name": "Impact Muang Thong Thani",
+   "nameTh": "อิมแพ็ค เมืองทองธานี",
+   "lat": 13.910441,
+   "lon": 100.54426
+  },
+  {
+   "id": "mrt_pink:MT02",
+   "line": "mrt_pink",
+   "code": "MT02",
+   "name": "Lake Muang Thong Thani",
+   "nameTh": "ทะเลสาบเมืองทองธานี",
+   "lat": 13.91838,
+   "lon": 100.545639
+  },
+  {
+   "id": "arl:A1",
+   "line": "arl",
+   "code": "A1",
+   "name": "Suvarnabhumi",
+   "nameTh": "สุวรรณภูมิ",
+   "lat": 13.694295,
+   "lon": 100.751295
+  },
+  {
+   "id": "arl:A2",
+   "line": "arl",
+   "code": "A2",
+   "name": "Lat Krabang",
+   "nameTh": "ลาดกระบัง",
+   "lat": 13.727682,
+   "lon": 100.748598
+  },
+  {
+   "id": "arl:A3",
+   "line": "arl",
+   "code": "A3",
+   "name": "Ban Thap Chang",
+   "nameTh": "บ้านทับช้าง",
+   "lat": 13.732888,
+   "lon": 100.690817
+  },
+  {
+   "id": "arl:A4",
+   "line": "arl",
+   "code": "A4",
+   "name": "Hua Mak",
+   "nameTh": "หัวหมาก",
+   "lat": 13.738017,
+   "lon": 100.645262
+  },
+  {
+   "id": "arl:A5",
+   "line": "arl",
+   "code": "A5",
+   "name": "Ramkhamhaeng",
+   "nameTh": "รามคำแหง",
+   "lat": 13.742993,
+   "lon": 100.600154
+  },
+  {
+   "id": "arl:A6",
+   "line": "arl",
+   "code": "A6",
+   "name": "Makkasan",
+   "nameTh": "มักกะสัน",
+   "lat": 13.750909,
+   "lon": 100.561143
+  },
+  {
+   "id": "arl:A7",
+   "line": "arl",
+   "code": "A7",
+   "name": "Ratchaprarop",
+   "nameTh": "ราชปรารภ",
+   "lat": 13.755107,
+   "lon": 100.542124
+  },
+  {
+   "id": "arl:A8",
+   "line": "arl",
+   "code": "A8",
+   "name": "Phaya Thai",
+   "nameTh": "พญาไท",
+   "lat": 13.75671,
+   "lon": 100.534907
+  },
+  {
+   "id": "srt_dark_red:RN01",
+   "line": "srt_dark_red",
+   "code": "RN01",
+   "name": "Krung Thep Aphiwat",
+   "nameTh": "กรุงเทพอภิวัฒน์",
+   "lat": 13.804031,
+   "lon": 100.541711
+  },
+  {
+   "id": "srt_dark_red:RN02",
+   "line": "srt_dark_red",
+   "code": "RN02",
+   "name": "Chatuchak",
+   "nameTh": "จตุจักร",
+   "lat": 13.826618,
+   "lon": 100.549474
+  },
+  {
+   "id": "srt_dark_red:RN03",
+   "line": "srt_dark_red",
+   "code": "RN03",
+   "name": "Wat Samian Nari",
+   "nameTh": "วัดเสมียนนารี",
+   "lat": 13.841593,
+   "lon": 100.557499
+  },
+  {
+   "id": "srt_dark_red:RN04",
+   "line": "srt_dark_red",
+   "code": "RN04",
+   "name": "Bang Khen",
+   "nameTh": "บางเขน",
+   "lat": 13.849366,
+   "lon": 100.561672
+  },
+  {
+   "id": "srt_dark_red:RN05",
+   "line": "srt_dark_red",
+   "code": "RN05",
+   "name": "Thung Song Hong",
+   "nameTh": "ทุ่งสองห้อง",
+   "lat": 13.860206,
+   "lon": 100.567531
+  },
+  {
+   "id": "srt_dark_red:RN06",
+   "line": "srt_dark_red",
+   "code": "RN06",
+   "name": "Lak Si",
+   "nameTh": "หลักสี่",
+   "lat": 13.886314,
+   "lon": 100.581936
+  },
+  {
+   "id": "srt_dark_red:RN07",
+   "line": "srt_dark_red",
+   "code": "RN07",
+   "name": "Kan Kheha",
+   "nameTh": "การเคหะ",
+   "lat": 13.898657,
+   "lon": 100.588873
+  },
+  {
+   "id": "srt_dark_red:RN08",
+   "line": "srt_dark_red",
+   "code": "RN08",
+   "name": "Don Mueang",
+   "nameTh": "ดอนเมือง",
+   "lat": 13.914688,
+   "lon": 100.597869
+  },
+  {
+   "id": "srt_dark_red:RN09",
+   "line": "srt_dark_red",
+   "code": "RN09",
+   "name": "Lak Hok",
+   "nameTh": "หลักหก",
+   "lat": 13.965723,
+   "lon": 100.605375
+  },
+  {
+   "id": "srt_dark_red:RN10",
+   "line": "srt_dark_red",
+   "code": "RN10",
+   "name": "Rangsit",
+   "nameTh": "รังสิต",
+   "lat": 13.990542,
+   "lon": 100.602154
+  }
+ ],
+ "edges": [
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N24",
+   "to": "bts_sukhumvit:N23",
+   "minutes": 5.27,
+   "km": 2.567
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N23",
+   "to": "bts_sukhumvit:N22",
+   "minutes": 2.36,
+   "km": 0.968
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N22",
+   "to": "bts_sukhumvit:N21",
+   "minutes": 2.43,
+   "km": 1.005
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N21",
+   "to": "bts_sukhumvit:N20",
+   "minutes": 4.15,
+   "km": 1.951
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N20",
+   "to": "bts_sukhumvit:N19",
+   "minutes": 2.65,
+   "km": 1.129
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N19",
+   "to": "bts_sukhumvit:N18",
+   "minutes": 2.11,
+   "km": 0.83
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N18",
+   "to": "bts_sukhumvit:N17",
+   "minutes": 2.38,
+   "km": 0.979
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N17",
+   "to": "bts_sukhumvit:N16",
+   "minutes": 2.56,
+   "km": 1.078
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N16",
+   "to": "bts_sukhumvit:N15",
+   "minutes": 3.5,
+   "km": 1.595
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N15",
+   "to": "bts_sukhumvit:N14",
+   "minutes": 2.04,
+   "km": 0.791
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N14",
+   "to": "bts_sukhumvit:N13",
+   "minutes": 2.61,
+   "km": 1.108
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N13",
+   "to": "bts_sukhumvit:N12",
+   "minutes": 2.09,
+   "km": 0.817
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N12",
+   "to": "bts_sukhumvit:N11",
+   "minutes": 2.27,
+   "km": 0.921
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N11",
+   "to": "bts_sukhumvit:N10",
+   "minutes": 2.01,
+   "km": 0.777
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N10",
+   "to": "bts_sukhumvit:N9",
+   "minutes": 2.48,
+   "km": 1.036
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N9",
+   "to": "bts_sukhumvit:N8",
+   "minutes": 4.12,
+   "km": 1.935
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N8",
+   "to": "bts_sukhumvit:N7",
+   "minutes": 2.71,
+   "km": 1.161
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N7",
+   "to": "bts_sukhumvit:N5",
+   "minutes": 3.86,
+   "km": 1.794
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N5",
+   "to": "bts_sukhumvit:N4",
+   "minutes": 2.24,
+   "km": 0.9
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N4",
+   "to": "bts_sukhumvit:N3",
+   "minutes": 3.0,
+   "km": 1.322
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N3",
+   "to": "bts_sukhumvit:N2",
+   "minutes": 2.03,
+   "km": 0.788
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N2",
+   "to": "bts_sukhumvit:N1",
+   "minutes": 1.82,
+   "km": 0.669
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:N1",
+   "to": "bts_sukhumvit:CEN",
+   "minutes": 2.08,
+   "km": 0.813
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:CEN",
+   "to": "bts_sukhumvit:E1",
+   "minutes": 2.51,
+   "km": 1.048
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E1",
+   "to": "bts_sukhumvit:E2",
+   "minutes": 1.87,
+   "km": 0.7
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E2",
+   "to": "bts_sukhumvit:E3",
+   "minutes": 2.08,
+   "km": 0.812
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E3",
+   "to": "bts_sukhumvit:E4",
+   "minutes": 1.89,
+   "km": 0.71
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E4",
+   "to": "bts_sukhumvit:E5",
+   "minutes": 2.97,
+   "km": 1.304
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E5",
+   "to": "bts_sukhumvit:E6",
+   "minutes": 2.92,
+   "km": 1.276
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E6",
+   "to": "bts_sukhumvit:E7",
+   "minutes": 2.41,
+   "km": 0.995
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E7",
+   "to": "bts_sukhumvit:E8",
+   "minutes": 2.21,
+   "km": 0.885
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E8",
+   "to": "bts_sukhumvit:E9",
+   "minutes": 3.55,
+   "km": 1.623
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E9",
+   "to": "bts_sukhumvit:E10",
+   "minutes": 2.73,
+   "km": 1.174
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E10",
+   "to": "bts_sukhumvit:E11",
+   "minutes": 2.88,
+   "km": 1.253
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E11",
+   "to": "bts_sukhumvit:E12",
+   "minutes": 2.2,
+   "km": 0.88
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E12",
+   "to": "bts_sukhumvit:E13",
+   "minutes": 3.35,
+   "km": 1.513
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E13",
+   "to": "bts_sukhumvit:E14",
+   "minutes": 2.25,
+   "km": 0.906
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E14",
+   "to": "bts_sukhumvit:E15",
+   "minutes": 4.05,
+   "km": 1.899
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E15",
+   "to": "bts_sukhumvit:E16",
+   "minutes": 2.77,
+   "km": 1.191
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E16",
+   "to": "bts_sukhumvit:E17",
+   "minutes": 4.05,
+   "km": 1.896
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E17",
+   "to": "bts_sukhumvit:E18",
+   "minutes": 3.65,
+   "km": 1.677
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E18",
+   "to": "bts_sukhumvit:E19",
+   "minutes": 2.05,
+   "km": 0.797
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E19",
+   "to": "bts_sukhumvit:E20",
+   "minutes": 3.96,
+   "km": 1.85
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E20",
+   "to": "bts_sukhumvit:E21",
+   "minutes": 2.32,
+   "km": 0.947
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E21",
+   "to": "bts_sukhumvit:E22",
+   "minutes": 2.09,
+   "km": 0.822
+  },
+  {
+   "line": "bts_sukhumvit",
+   "from": "bts_sukhumvit:E22",
+   "to": "bts_sukhumvit:E23",
+   "minutes": 2.85,
+   "km": 1.239
+  },
+  {
+   "line": "bts_silom",
+   "from": "bts_silom:W1",
+   "to": "bts_silom:CEN",
+   "minutes": 1.71,
+   "km": 0.609
+  },
+  {
+   "line": "bts_silom",
+   "from": "bts_silom:CEN",
+   "to": "bts_silom:S1",
+   "minutes": 2.35,
+   "km": 0.961
+  },
+  {
+   "line": "bts_silom",
+   "from": "bts_silom:S1",
+   "to": "bts_silom:S2",
+   "minutes": 3.21,
+   "km": 1.433
+  },
+  {
+   "line": "bts_silom",
+   "from": "bts_silom:S2",
+   "to": "bts_silom:S3",
+   "minutes": 2.17,
+   "km": 0.866
+  },
+  {
+   "line": "bts_silom",
+   "from": "bts_silom:S3",
+   "to": "bts_silom:S4",
+   "minutes": 1.4,
+   "km": 0.439
+  },
+  {
+   "line": "bts_silom",
+   "from": "bts_silom:S4",
+   "to": "bts_silom:S5",
+   "minutes": 1.76,
+   "km": 0.637
+  },
+  {
+   "line": "bts_silom",
+   "from": "bts_silom:S5",
+   "to": "bts_silom:S6",
+   "minutes": 2.14,
+   "km": 0.848
+  },
+  {
+   "line": "bts_silom",
+   "from": "bts_silom:S6",
+   "to": "bts_silom:S7",
+   "minutes": 3.08,
+   "km": 1.366
+  },
+  {
+   "line": "bts_silom",
+   "from": "bts_silom:S7",
+   "to": "bts_silom:S8",
+   "minutes": 2.2,
+   "km": 0.882
+  },
+  {
+   "line": "bts_silom",
+   "from": "bts_silom:S8",
+   "to": "bts_silom:S9",
+   "minutes": 2.59,
+   "km": 1.095
+  },
+  {
+   "line": "bts_silom",
+   "from": "bts_silom:S9",
+   "to": "bts_silom:S10",
+   "minutes": 2.85,
+   "km": 1.239
+  },
+  {
+   "line": "bts_silom",
+   "from": "bts_silom:S10",
+   "to": "bts_silom:S11",
+   "minutes": 2.27,
+   "km": 0.918
+  },
+  {
+   "line": "bts_silom",
+   "from": "bts_silom:S11",
+   "to": "bts_silom:S12",
+   "minutes": 3.51,
+   "km": 1.601
+  },
+  {
+   "line": "bts_gold",
+   "from": "bts_gold:G1",
+   "to": "bts_gold:G2",
+   "minutes": 2.75,
+   "km": 0.897
+  },
+  {
+   "line": "bts_gold",
+   "from": "bts_gold:G2",
+   "to": "bts_gold:G3",
+   "minutes": 1.77,
+   "km": 0.488
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL38",
+   "to": "mrt_blue:BL37",
+   "minutes": 3.18,
+   "km": 1.505
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL37",
+   "to": "mrt_blue:BL36",
+   "minutes": 3.01,
+   "km": 1.404
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL36",
+   "to": "mrt_blue:BL35",
+   "minutes": 2.89,
+   "km": 1.336
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL35",
+   "to": "mrt_blue:BL34",
+   "minutes": 3.11,
+   "km": 1.464
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL34",
+   "to": "mrt_blue:BL33",
+   "minutes": 2.44,
+   "km": 1.075
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL33",
+   "to": "mrt_blue:BL01",
+   "minutes": 2.67,
+   "km": 1.208
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL01",
+   "to": "mrt_blue:BL02",
+   "minutes": 2.87,
+   "km": 1.322
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL02",
+   "to": "mrt_blue:BL03",
+   "minutes": 3.83,
+   "km": 1.884
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL03",
+   "to": "mrt_blue:BL04",
+   "minutes": 2.34,
+   "km": 1.016
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL04",
+   "to": "mrt_blue:BL05",
+   "minutes": 4.35,
+   "km": 2.19
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL05",
+   "to": "mrt_blue:BL06",
+   "minutes": 2.7,
+   "km": 1.225
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL06",
+   "to": "mrt_blue:BL07",
+   "minutes": 3.5,
+   "km": 1.691
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL07",
+   "to": "mrt_blue:BL08",
+   "minutes": 2.28,
+   "km": 0.978
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL08",
+   "to": "mrt_blue:BL09",
+   "minutes": 3.41,
+   "km": 1.638
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL09",
+   "to": "mrt_blue:BL10",
+   "minutes": 2.43,
+   "km": 1.069
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL10",
+   "to": "mrt_blue:BL11",
+   "minutes": 2.8,
+   "km": 1.281
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL11",
+   "to": "mrt_blue:BL12",
+   "minutes": 2.32,
+   "km": 1.002
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL12",
+   "to": "mrt_blue:BL13",
+   "minutes": 2.08,
+   "km": 0.861
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL13",
+   "to": "mrt_blue:BL14",
+   "minutes": 3.22,
+   "km": 1.526
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL14",
+   "to": "mrt_blue:BL15",
+   "minutes": 3.23,
+   "km": 1.535
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL15",
+   "to": "mrt_blue:BL16",
+   "minutes": 2.19,
+   "km": 0.928
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL16",
+   "to": "mrt_blue:BL17",
+   "minutes": 2.55,
+   "km": 1.14
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL17",
+   "to": "mrt_blue:BL18",
+   "minutes": 2.83,
+   "km": 1.299
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL18",
+   "to": "mrt_blue:BL19",
+   "minutes": 3.28,
+   "km": 1.566
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL19",
+   "to": "mrt_blue:BL20",
+   "minutes": 2.63,
+   "km": 1.183
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL20",
+   "to": "mrt_blue:BL21",
+   "minutes": 2.35,
+   "km": 1.02
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL21",
+   "to": "mrt_blue:BL22",
+   "minutes": 3.0,
+   "km": 1.398
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL22",
+   "to": "mrt_blue:BL23",
+   "minutes": 3.7,
+   "km": 1.809
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL23",
+   "to": "mrt_blue:BL24",
+   "minutes": 1.71,
+   "km": 0.65
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL24",
+   "to": "mrt_blue:BL25",
+   "minutes": 2.47,
+   "km": 1.092
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL25",
+   "to": "mrt_blue:BL26",
+   "minutes": 2.48,
+   "km": 1.098
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL26",
+   "to": "mrt_blue:BL27",
+   "minutes": 2.11,
+   "km": 0.881
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL27",
+   "to": "mrt_blue:BL28",
+   "minutes": 3.43,
+   "km": 1.653
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL28",
+   "to": "mrt_blue:BL29",
+   "minutes": 2.33,
+   "km": 1.01
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL29",
+   "to": "mrt_blue:BL30",
+   "minutes": 2.41,
+   "km": 1.058
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL30",
+   "to": "mrt_blue:BL31",
+   "minutes": 2.23,
+   "km": 0.952
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL31",
+   "to": "mrt_blue:BL32",
+   "minutes": 2.77,
+   "km": 1.263
+  },
+  {
+   "line": "mrt_blue",
+   "from": "mrt_blue:BL32",
+   "to": "mrt_blue:BL01",
+   "minutes": 3.54,
+   "km": 1.716
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP01",
+   "to": "mrt_purple:PP02",
+   "minutes": 2.77,
+   "km": 1.377
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP02",
+   "to": "mrt_purple:PP03",
+   "minutes": 2.81,
+   "km": 1.4
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP03",
+   "to": "mrt_purple:PP04",
+   "minutes": 3.27,
+   "km": 1.688
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP04",
+   "to": "mrt_purple:PP05",
+   "minutes": 2.66,
+   "km": 1.302
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP05",
+   "to": "mrt_purple:PP06",
+   "minutes": 2.66,
+   "km": 1.304
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP06",
+   "to": "mrt_purple:PP07",
+   "minutes": 2.74,
+   "km": 1.353
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP07",
+   "to": "mrt_purple:PP08",
+   "minutes": 3.07,
+   "km": 1.567
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP08",
+   "to": "mrt_purple:PP09",
+   "minutes": 3.3,
+   "km": 1.707
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP09",
+   "to": "mrt_purple:PP10",
+   "minutes": 2.71,
+   "km": 1.337
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP10",
+   "to": "mrt_purple:PP11",
+   "minutes": 2.17,
+   "km": 0.997
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP11",
+   "to": "mrt_purple:PP12",
+   "minutes": 2.83,
+   "km": 1.411
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP12",
+   "to": "mrt_purple:PP13",
+   "minutes": 2.31,
+   "km": 1.081
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP13",
+   "to": "mrt_purple:PP14",
+   "minutes": 3.4,
+   "km": 1.776
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP14",
+   "to": "mrt_purple:PP15",
+   "minutes": 2.76,
+   "km": 1.365
+  },
+  {
+   "line": "mrt_purple",
+   "from": "mrt_purple:PP15",
+   "to": "mrt_purple:PP16",
+   "minutes": 3.26,
+   "km": 1.683
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL01",
+   "to": "mrt_yellow:YL02",
+   "minutes": 3.09,
+   "km": 1.369
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL02",
+   "to": "mrt_yellow:YL03",
+   "minutes": 3.11,
+   "km": 1.378
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL03",
+   "to": "mrt_yellow:YL04",
+   "minutes": 3.81,
+   "km": 1.768
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL04",
+   "to": "mrt_yellow:YL05",
+   "minutes": 2.09,
+   "km": 0.818
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL05",
+   "to": "mrt_yellow:YL06",
+   "minutes": 2.93,
+   "km": 1.28
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL06",
+   "to": "mrt_yellow:YL07",
+   "minutes": 2.23,
+   "km": 0.899
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL07",
+   "to": "mrt_yellow:YL08",
+   "minutes": 3.03,
+   "km": 1.336
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL08",
+   "to": "mrt_yellow:YL09",
+   "minutes": 2.61,
+   "km": 1.103
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL09",
+   "to": "mrt_yellow:YL10",
+   "minutes": 3.1,
+   "km": 1.373
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL10",
+   "to": "mrt_yellow:YL11",
+   "minutes": 3.81,
+   "km": 1.767
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL11",
+   "to": "mrt_yellow:YL12",
+   "minutes": 2.97,
+   "km": 1.306
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL12",
+   "to": "mrt_yellow:YL13",
+   "minutes": 3.74,
+   "km": 1.725
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL13",
+   "to": "mrt_yellow:YL14",
+   "minutes": 2.83,
+   "km": 1.227
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL14",
+   "to": "mrt_yellow:YL15",
+   "minutes": 2.84,
+   "km": 1.234
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL15",
+   "to": "mrt_yellow:YL16",
+   "minutes": 3.72,
+   "km": 1.717
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL16",
+   "to": "mrt_yellow:YL17",
+   "minutes": 2.56,
+   "km": 1.077
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL17",
+   "to": "mrt_yellow:YL18",
+   "minutes": 3.44,
+   "km": 1.564
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL18",
+   "to": "mrt_yellow:YL19",
+   "minutes": 3.4,
+   "km": 1.541
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL19",
+   "to": "mrt_yellow:YL20",
+   "minutes": 3.22,
+   "km": 1.44
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL20",
+   "to": "mrt_yellow:YL21",
+   "minutes": 2.33,
+   "km": 0.951
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL21",
+   "to": "mrt_yellow:YL22",
+   "minutes": 3.7,
+   "km": 1.707
+  },
+  {
+   "line": "mrt_yellow",
+   "from": "mrt_yellow:YL22",
+   "to": "mrt_yellow:YL23",
+   "minutes": 3.95,
+   "km": 1.843
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK01",
+   "to": "mrt_pink:PK02",
+   "minutes": 1.44,
+   "km": 0.46
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK02",
+   "to": "mrt_pink:PK03",
+   "minutes": 3.27,
+   "km": 1.468
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK03",
+   "to": "mrt_pink:PK04",
+   "minutes": 4.12,
+   "km": 1.938
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK04",
+   "to": "mrt_pink:PK05",
+   "minutes": 2.76,
+   "km": 1.187
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK05",
+   "to": "mrt_pink:PK06",
+   "minutes": 2.3,
+   "km": 0.938
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK06",
+   "to": "mrt_pink:PK07",
+   "minutes": 2.76,
+   "km": 1.187
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK07",
+   "to": "mrt_pink:PK08",
+   "minutes": 3.54,
+   "km": 1.62
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK08",
+   "to": "mrt_pink:PK09",
+   "minutes": 3.01,
+   "km": 1.325
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK09",
+   "to": "mrt_pink:PK10",
+   "minutes": 2.52,
+   "km": 1.054
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK10",
+   "to": "mrt_pink:PK11",
+   "minutes": 3.24,
+   "km": 1.451
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK11",
+   "to": "mrt_pink:PK12",
+   "minutes": 2.22,
+   "km": 0.893
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK12",
+   "to": "mrt_pink:PK13",
+   "minutes": 2.5,
+   "km": 1.047
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK13",
+   "to": "mrt_pink:PK14",
+   "minutes": 2.26,
+   "km": 0.915
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK14",
+   "to": "mrt_pink:PK15",
+   "minutes": 2.27,
+   "km": 0.917
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK15",
+   "to": "mrt_pink:PK16",
+   "minutes": 2.67,
+   "km": 1.14
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK16",
+   "to": "mrt_pink:PK17",
+   "minutes": 1.97,
+   "km": 0.752
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK17",
+   "to": "mrt_pink:PK18",
+   "minutes": 4.28,
+   "km": 2.024
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK18",
+   "to": "mrt_pink:PK19",
+   "minutes": 2.62,
+   "km": 1.109
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK19",
+   "to": "mrt_pink:PK20",
+   "minutes": 2.08,
+   "km": 0.814
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK20",
+   "to": "mrt_pink:PK21",
+   "minutes": 3.18,
+   "km": 1.421
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK21",
+   "to": "mrt_pink:PK22",
+   "minutes": 2.39,
+   "km": 0.984
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK22",
+   "to": "mrt_pink:PK23",
+   "minutes": 2.68,
+   "km": 1.141
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK23",
+   "to": "mrt_pink:PK24",
+   "minutes": 2.99,
+   "km": 1.313
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK24",
+   "to": "mrt_pink:PK25",
+   "minutes": 3.49,
+   "km": 1.587
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK25",
+   "to": "mrt_pink:PK26",
+   "minutes": 3.09,
+   "km": 1.369
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK26",
+   "to": "mrt_pink:PK27",
+   "minutes": 4.36,
+   "km": 2.067
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK27",
+   "to": "mrt_pink:PK28",
+   "minutes": 2.66,
+   "km": 1.13
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK28",
+   "to": "mrt_pink:PK29",
+   "minutes": 3.4,
+   "km": 1.541
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK29",
+   "to": "mrt_pink:PK30",
+   "minutes": 2.31,
+   "km": 0.939
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:PK10",
+   "to": "mrt_pink:MT01",
+   "minutes": 3.58,
+   "km": 1.637
+  },
+  {
+   "line": "mrt_pink",
+   "from": "mrt_pink:MT01",
+   "to": "mrt_pink:MT02",
+   "minutes": 2.36,
+   "km": 0.967
+  },
+  {
+   "line": "arl",
+   "from": "arl:A1",
+   "to": "arl:A2",
+   "minutes": 3.72,
+   "km": 4.022
+  },
+  {
+   "line": "arl",
+   "from": "arl:A2",
+   "to": "arl:A3",
+   "minutes": 5.78,
+   "km": 6.77
+  },
+  {
+   "line": "arl",
+   "from": "arl:A3",
+   "to": "arl:A4",
+   "minutes": 4.71,
+   "km": 5.35
+  },
+  {
+   "line": "arl",
+   "from": "arl:A4",
+   "to": "arl:A5",
+   "minutes": 4.67,
+   "km": 5.296
+  },
+  {
+   "line": "arl",
+   "from": "arl:A5",
+   "to": "arl:A6",
+   "minutes": 4.19,
+   "km": 4.649
+  },
+  {
+   "line": "arl",
+   "from": "arl:A6",
+   "to": "arl:A7",
+   "minutes": 2.41,
+   "km": 2.275
+  },
+  {
+   "line": "arl",
+   "from": "arl:A7",
+   "to": "arl:A8",
+   "minutes": 1.35,
+   "km": 0.864
+  },
+  {
+   "line": "srt_dark_red",
+   "from": "srt_dark_red:RN01",
+   "to": "srt_dark_red:RN02",
+   "minutes": 2.99,
+   "km": 2.86
+  },
+  {
+   "line": "srt_dark_red",
+   "from": "srt_dark_red:RN02",
+   "to": "srt_dark_red:RN03",
+   "minutes": 2.32,
+   "km": 2.027
+  },
+  {
+   "line": "srt_dark_red",
+   "from": "srt_dark_red:RN03",
+   "to": "srt_dark_red:RN04",
+   "minutes": 1.54,
+   "km": 1.053
+  },
+  {
+   "line": "srt_dark_red",
+   "from": "srt_dark_red:RN04",
+   "to": "srt_dark_red:RN05",
+   "minutes": 1.88,
+   "km": 1.47
+  },
+  {
+   "line": "srt_dark_red",
+   "from": "srt_dark_red:RN05",
+   "to": "srt_dark_red:RN06",
+   "minutes": 3.55,
+   "km": 3.557
+  },
+  {
+   "line": "srt_dark_red",
+   "from": "srt_dark_red:RN06",
+   "to": "srt_dark_red:RN07",
+   "minutes": 2.05,
+   "km": 1.689
+  },
+  {
+   "line": "srt_dark_red",
+   "from": "srt_dark_red:RN07",
+   "to": "srt_dark_red:RN08",
+   "minutes": 2.45,
+   "km": 2.192
+  },
+  {
+   "line": "srt_dark_red",
+   "from": "srt_dark_red:RN08",
+   "to": "srt_dark_red:RN09",
+   "minutes": 5.65,
+   "km": 6.191
+  },
+  {
+   "line": "srt_dark_red",
+   "from": "srt_dark_red:RN09",
+   "to": "srt_dark_red:RN10",
+   "minutes": 3.1,
+   "km": 3.004
+  }
+ ],
+ "transfers": [
+  {
+   "from": "bts_sukhumvit:CEN",
+   "to": "bts_silom:CEN",
+   "minutes": 2,
+   "note": "Gleicher Bahnsteig-Komplex, Ebene wechseln"
+  },
+  {
+   "from": "bts_silom:S7",
+   "to": "bts_gold:G1",
+   "minutes": 4,
+   "note": "Über die Verbindungsbrücke"
+  },
+  {
+   "from": "bts_sukhumvit:N2",
+   "to": "arl:A8",
+   "minutes": 5,
+   "note": "Skywalk zwischen BTS und ARL"
+  },
+  {
+   "from": "bts_sukhumvit:N8",
+   "to": "mrt_blue:BL13",
+   "minutes": 5,
+   "note": "Mo Chit ↔ Chatuchak Park"
+  },
+  {
+   "from": "bts_sukhumvit:N9",
+   "to": "mrt_blue:BL14",
+   "minutes": 5,
+   "note": "Ha Yaek Lat Phrao ↔ Phahon Yothin"
+  },
+  {
+   "from": "bts_sukhumvit:E4",
+   "to": "mrt_blue:BL22",
+   "minutes": 4,
+   "note": "Asok ↔ Sukhumvit"
+  },
+  {
+   "from": "bts_silom:S2",
+   "to": "mrt_blue:BL26",
+   "minutes": 4,
+   "note": "Sala Daeng ↔ Si Lom"
+  },
+  {
+   "from": "bts_silom:S12",
+   "to": "mrt_blue:BL34",
+   "minutes": 4,
+   "note": "Bang Wa BTS ↔ MRT"
+  },
+  {
+   "from": "arl:A6",
+   "to": "mrt_blue:BL21",
+   "minutes": 7,
+   "note": "Makkasan ↔ Phetchaburi, überdachter Gang"
+  },
+  {
+   "from": "mrt_blue:BL10",
+   "to": "mrt_purple:PP16",
+   "minutes": 3,
+   "note": "Tao Poon"
+  },
+  {
+   "from": "mrt_blue:BL11",
+   "to": "srt_dark_red:RN01",
+   "minutes": 7,
+   "note": "Bang Sue ↔ Krung Thep Aphiwat"
+  },
+  {
+   "from": "mrt_blue:BL15",
+   "to": "mrt_yellow:YL01",
+   "minutes": 5,
+   "note": "Lat Phrao"
+  },
+  {
+   "from": "mrt_purple:PP11",
+   "to": "mrt_pink:PK01",
+   "minutes": 4,
+   "note": "Nonthaburi Civic Center"
+  },
+  {
+   "from": "bts_sukhumvit:N17",
+   "to": "mrt_pink:PK16",
+   "minutes": 5,
+   "note": "Wat Phra Sri Mahathat"
+  },
+  {
+   "from": "mrt_pink:PK14",
+   "to": "srt_dark_red:RN06",
+   "minutes": 5,
+   "note": "Lak Si"
+  },
+  {
+   "from": "bts_sukhumvit:E15",
+   "to": "mrt_yellow:YL23",
+   "minutes": 4,
+   "note": "Samrong"
+  },
+  {
+   "from": "arl:A4",
+   "to": "mrt_yellow:YL11",
+   "minutes": 5,
+   "note": "Hua Mak"
+  },
+  {
+   "from": "bts_sukhumvit:N8",
+   "to": "srt_dark_red:RN02",
+   "minutes": 12,
+   "note": "Mo Chit ↔ Chatuchak (SRT), längerer Fußweg"
+  }
+ ],
+ "btsCore": {
+  "bts_sukhumvit": [
+   "N8",
+   "N7",
+   "N5",
+   "N4",
+   "N3",
+   "N2",
+   "N1",
+   "CEN",
+   "E1",
+   "E2",
+   "E3",
+   "E4",
+   "E5",
+   "E6",
+   "E7",
+   "E8",
+   "E9"
+  ],
+  "bts_silom": [
+   "W1",
+   "CEN",
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "S7",
+   "S8"
+  ]
+ },
+ "btsFare": {
+  "coreTable": [
+   17,
+   25,
+   28,
+   32,
+   35,
+   40,
+   43,
+   47
+  ],
+  "extBase": 17,
+  "extStep": 2,
+  "extMax": 45,
+  "silomExtMax": 24,
+  "cap": 65
+ }
+}

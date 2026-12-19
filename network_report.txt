@@ -1,0 +1,10 @@
+network.json: 191 Stationen, 183 Kanten, 18 Umstiege, geschätzt: 0
+bts_sukhumvit: 47/47 aus OSM
+bts_silom: 14/14 aus OSM
+bts_gold: 3/3 aus OSM
+mrt_blue: 38/38 aus OSM
+mrt_purple: 16/16 aus OSM
+mrt_yellow: 23/23 aus OSM
+mrt_pink: 33/33 aus OSM
+arl: 8/8 aus OSM
+srt_dark_red: 10/10 aus OSM
